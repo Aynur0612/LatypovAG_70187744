@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Configuration xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5d4cc084-bf6e-4cc2-a278-79c4c7382ea5">
+  <name>ЛатыповАГ_70187744</name>
+  <synonym>
+    <key>ru</key>
+    <value>Латыпов А.Г. 70 187 744</value>
+  </synonym>
+  <containedObjects classId="9cd510cd-abfc-11d4-9434-004095e12fc7" objectId="826ac914-15e3-418d-8756-9fb7334d1dd6"/>
+  <containedObjects classId="9fcd25a0-4822-11d4-9414-008048da11f9" objectId="7e0eaa02-1fe3-4773-bfb3-7096170ae78b"/>
+  <containedObjects classId="e3687481-0a87-462c-a166-9f34594f9bba" objectId="f628be83-99ee-40c0-b2ab-ed571c63a645"/>
+  <containedObjects classId="9de14907-ec23-4a07-96f0-85521cb6b53b" objectId="3179e2e4-b255-473a-b21c-281d0432ff92"/>
+  <containedObjects classId="51f2d5d8-ea4d-4064-8892-82951750031e" objectId="5e3f19f2-e316-4383-a2ca-7edc6ce18131"/>
+  <containedObjects classId="e68182ea-4237-4383-967f-90c1e3370bc7" objectId="0f3238ae-c398-4ae2-8dff-47621f524fca"/>
+  <containedObjects classId="fb282519-d103-4dd3-bc12-cb271d631dfc" objectId="33621c27-b0a8-4e56-a554-e66763ae8ec7"/>
+  <configurationExtensionCompatibilityMode>8.3.18</configurationExtensionCompatibilityMode>
+  <defaultRunMode>ManagedApplication</defaultRunMode>
+  <usePurposes>PersonalComputer</usePurposes>
+  <scriptVariant>Russian</scriptVariant>
+  <defaultRoles>Role.АдминистраторСистемы</defaultRoles>
+  <vendor>Латыпов Айнур Гиндуллович (МУИВ, ID 70187744)</vendor>
+  <version>1.0.4.2</version>
+  <usedMobileApplicationFunctionalities>
+    <functionality>
+      <use>true</use>
+    </functionality>
+    <functionality>
+      <functionality>OSBackup</functionality>
+      <use>true</use>
+    </functionality>
+  </usedMobileApplicationFunctionalities>
+  <defaultLanguage>Language.Русский</defaultLanguage>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <objectAutonumerationMode>NotAutoFree</objectAutonumerationMode>
+  <modalityUseMode>DontUse</modalityUseMode>
+  <synchronousPlatformExtensionAndAddInCallUseMode>DontUse</synchronousPlatformExtensionAndAddInCallUseMode>
+  <compatibilityMode>8.3.18</compatibilityMode>
+  <languages uuid="5e764adf-50dd-40ed-84ae-7ff7d4e6aa70">
+    <name>Русский</name>
+    <synonym>
+      <key>ru</key>
+      <value>Русский</value>
+    </synonym>
+    <languageCode>ru</languageCode>
+  </languages>
+  <subsystems>Subsystem.КонтингентИУчебныеГруппы</subsystems>
+  <subsystems>Subsystem.УспеваемостьИПосещаемость</subsystems>
+  <subsystems>Subsystem.ВоспитательнаяРабота</subsystems>
+  <subsystems>Subsystem.РабочийСтолКуратора</subsystems>
+  <roles>Role.АдминистраторСистемы</roles>
+  <roles>Role.КураторУчебнойГруппы</roles>
+  <roles>Role.СтаршийПедагогОтделения</roles>
+  <commonModules>CommonModule.ФормированиеХарактеристикСПКСервер</commonModules>
+  <commonModules>CommonModule.АналитикаИПечатьОтчетовКуратора</commonModules>
+  <commonModules>CommonModule.ИнициализацияТестовыхДанныхСПК</commonModules>
+  <constants>Constant.НаименованиеОбразовательнойОрганизации</constants>
+  <constants>Constant.ТекущийУчебныйГод</constants>
+  <constants>Constant.ПорогКритическихПропусковЧасов</constants>
+  <catalogs>Catalog.СтруктурныеПодразделения</catalogs>
+  <catalogs>Catalog.Студенты</catalogs>
+  <catalogs>Catalog.ВидыВоспитательныхМероприятий</catalogs>
+  <catalogs>Catalog.СпециальностиИПрофессии</catalogs>
+  <catalogs>Catalog.УчебныеГруппы</catalogs>
+  <catalogs>Catalog.СотрудникиКолледжа</catalogs>
+  <catalogs>Catalog.Должности</catalogs>
+  <catalogs>Catalog.УчебныеДисциплины</catalogs>
+  <catalogs>Catalog.УчебныеПериоды</catalogs>
+  <catalogs>Catalog.ОбщественныеПоручения</catalogs>
+  <catalogs>Catalog.ТворческиеИСпортивныеОбъединения</catalogs>
+  <catalogs>Catalog.ВидыДисциплинарныхВзысканийИПоощрений</catalogs>
+  <catalogs>Catalog.ПричиныПропусковЗанятий</catalogs>
+  <catalogs>Catalog.ШаблоныФразХарактеристик</catalogs>
+  <catalogs>Catalog.АдресатыВыдачиХарактеристик</catalogs>
+  <documents>Document.ВедомостьУчетаПосещаемости</documents>
+  <documents>Document.АттестационнаяВедомостьГруппы</documents>
+  <documents>Document.ВедомостьАкадемическихЗадолженностей</documents>
+  <documents>Document.ПротоколВоспитательногоМероприятия</documents>
+  <documents>Document.АктФиксацииДисциплинарногоНарушения</documents>
+  <documents>Document.ПротоколИндивидуальнойПрофилактическойРаботы</documents>
+  <documents>Document.АнкетаСоциальноПсихологическогоУчета</documents>
+  <documents>Document.ПротоколРодительскогоСобрания</documents>
+  <documents>Document.ПротоколКлассногоЧасаИИнструктажа</documents>
+  <documents>Document.ХарактеристикаСтудента</documents>
+  <enums>Enum.ПолФизическогоЛица</enums>
+  <enums>Enum.СтатусОбучающегося</enums>
+  <enums>Enum.УровеньМероприятия</enums>
+  <enums>Enum.СтатусСогласованияХарактеристики</enums>
+  <reports>Report.СводнаяВедомостьПосещаемостиИПропусков</reports>
+  <reports>Report.АнализУспеваемостиИАкадемическихЗадолженностей</reports>
+  <reports>Report.РейтингВоспитательнойИОбщественнойАктивности</reports>
+  <reports>Report.МониторингДисциплиныИПрофилактическойРаботы</reports>
+  <reports>Report.РеестрВыданныхХарактеристикСтудентов</reports>
+  <dataProcessors>DataProcessor.РабочийСтолКуратора</dataProcessors>
+  <informationRegisters>InformationRegister.СводныеПоказателиУспеваемостиИЗадолженностей</informationRegisters>
+  <informationRegisters>InformationRegister.ПсихологоПедагогическийПрофильСтудентов</informationRegisters>
+  <accumulationRegisters>AccumulationRegister.УчетПосещаемостиИПропусков</accumulationRegisters>
+  <accumulationRegisters>AccumulationRegister.РейтингВоспитательнойАктивности</accumulationRegisters>
+  <accumulationRegisters>AccumulationRegister.УчетДисциплинарныхЗамечанийИМер</accumulationRegisters>
+  <businessProcesses>BusinessProcess.СогласованиеИВыдачаХарактеристикиСтудента</businessProcesses>
+  <tasks>Task.ЗадачаПоВоспитательнойРаботе</tasks>
+</mdclass:Configuration>

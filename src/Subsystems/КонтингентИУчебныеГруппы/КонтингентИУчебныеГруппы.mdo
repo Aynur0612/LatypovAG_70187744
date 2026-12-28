@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e4582896-9b21-5822-9901-db780962d4bb">
+  <name>КонтингентИУчебныеГруппы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Контингент и учебные группы</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>Catalog.СтруктурныеПодразделения</content>
+  <content>Catalog.СпециальностиИПрофессии</content>
+  <content>Catalog.УчебныеГруппы</content>
+  <content>Catalog.Студенты</content>
+  <content>Catalog.СотрудникиКолледжа</content>
+  <content>Catalog.Должности</content>
+  <content>Constant.НаименованиеОбразовательнойОрганизации</content>
+  <content>Constant.ТекущийУчебныйГод</content>
+</mdclass:Subsystem>

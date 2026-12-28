@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="111925f4-8846-58b4-8ee4-0c9bb0d6c161">
+  <producedTypes>
+    <refType typeId="809ed59a-c041-5203-b3e4-ad31dfe8c5cb" valueTypeId="0c3bb3c5-49ef-5504-b018-2ab2886ee1f2"/>
+    <listType typeId="364342ab-dab2-54e5-b671-4e33ac644d35" valueTypeId="7ba2a05c-af21-5375-a523-9190f594904d"/>
+    <managerType typeId="f960b95b-0e43-5f61-b50d-53d5733d0b43" valueTypeId="ca74d9ad-daa0-57b0-93e8-823c91388b0c"/>
+  </producedTypes>
+  <name>СтатусСогласованияХарактеристики</name>
+  <synonym>
+    <key>ru</key>
+    <value>Статус согласования характеристики</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="f8636bd8-c39a-5757-b05a-a84abb494b0a">
+    <name>Черновик</name>
+    <synonym>
+      <key>ru</key>
+      <value>Черновик</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="23212de4-2e36-5c5e-a091-5ba1b25c0f39">
+    <name>НаСогласовании</name>
+    <synonym>
+      <key>ru</key>
+      <value>На согласовании</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="537f9f29-a991-5e88-b9d1-4268d7ea71be">
+    <name>Утверждена</name>
+    <synonym>
+      <key>ru</key>
+      <value>Утверждена</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="ba0c9af8-0fc1-56ed-82fc-bca12e022b52">
+    <name>ВозвращенаНаДоработку</name>
+    <synonym>
+      <key>ru</key>
+      <value>Возвращена на доработку</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="0af39378-7c52-5777-9dec-cf104448680d">
+    <name>ВыданаПоМестуТребования</name>
+    <synonym>
+      <key>ru</key>
+      <value>Выдана по месту требования</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

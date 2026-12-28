@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7bc8ae9a-53a3-5db2-a186-33364139e739">
+  <producedTypes>
+    <managerType typeId="23da9988-2e43-524d-ae4f-38446972047d" valueTypeId="de9bf2b1-f8bf-5335-a270-7dfb52659e63"/>
+    <valueManagerType typeId="fd78c138-f93c-57ff-bd17-8017d7adc201" valueTypeId="71eafce1-fecc-5258-9d48-f4a16e14672c"/>
+    <valueKeyType typeId="0e78ecb5-0ece-5f0d-bcf4-3ee7f82cb33a" valueTypeId="3d3d0cb5-c127-598c-9d27-92f7feb780eb"/>
+  </producedTypes>
+  <name>ТекущийУчебныйГод</name>
+  <synonym>
+    <key>ru</key>
+    <value>Текущий учебный год</value>
+  </synonym>
+  <type>
+    <types>String</types>
+    <stringQualifiers>
+      <length>30</length>
+    </stringQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ae8ff65b-7005-5f57-84b2-5e6b58c67ff9">
+  <producedTypes>
+    <managerType typeId="f81dfd4e-712b-5b2a-9d22-a773d047b9c2" valueTypeId="b152c294-b9d1-5ddd-b31a-69d73abdfe85"/>
+    <valueManagerType typeId="6aa1942e-c9aa-5a9d-a27c-af95ba2eb2f2" valueTypeId="74cd2777-6a7f-5cb7-863b-7a405dbcdbde"/>
+    <valueKeyType typeId="465316b7-3bc3-5fcb-8547-416cd6840391" valueTypeId="a1dc7813-edfb-54f7-916c-48a8d58f7ed1"/>
+  </producedTypes>
+  <name>ПорогКритическихПропусковЧасов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Порог критических пропусков (часов)</value>
+  </synonym>
+  <type>
+    <types>Number</types>
+    <numberQualifiers>
+      <precision>5</precision>
+    </numberQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

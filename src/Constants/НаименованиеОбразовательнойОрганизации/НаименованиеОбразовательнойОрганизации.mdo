@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="460b864b-f20c-5ec9-8305-c33b82d96b51">
+  <producedTypes>
+    <managerType typeId="ec9f75ab-007a-52c9-94b0-39175dfb23d8" valueTypeId="74954baf-45b2-57c8-b2ec-b83fbb10c876"/>
+    <valueManagerType typeId="97c7fc5d-d6f5-5bd4-98c7-d33337838ed7" valueTypeId="08be29c9-4fb3-502e-9718-672d535b17d4"/>
+    <valueKeyType typeId="5b447005-bfa4-5d5d-a3fb-268a15345dad" valueTypeId="2a97c84c-b6b4-5463-b13e-87b42526b955"/>
+  </producedTypes>
+  <name>НаименованиеОбразовательнойОрганизации</name>
+  <synonym>
+    <key>ru</key>
+    <value>Наименование образовательной организации</value>
+  </synonym>
+  <type>
+    <types>String</types>
+    <stringQualifiers/>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

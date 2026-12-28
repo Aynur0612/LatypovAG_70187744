@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="676bef16-189c-5fd5-abd7-56717e522f85">
+  <producedTypes>
+    <refType typeId="7ad11f07-6506-560b-b953-a78c240c570e" valueTypeId="7eac1918-f5d4-5a66-8b2e-c1ec2218a61b"/>
+    <listType typeId="8c790ec1-3ca3-5f01-babb-c77826c1c834" valueTypeId="14a4fdc9-2306-54ae-a0a3-1f789fca294f"/>
+    <managerType typeId="db78225c-1c35-5945-836e-00bf94a12ab8" valueTypeId="5b74afcb-ab21-5528-aa17-82617bc1cb0c"/>
+  </producedTypes>
+  <name>СтатусОбучающегося</name>
+  <synonym>
+    <key>ru</key>
+    <value>Статус обучающегося</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="be9286f6-971d-57a4-b08b-954266739908">
+    <name>Обучается</name>
+    <synonym>
+      <key>ru</key>
+      <value>Обучается</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="ac123551-f4d8-5d9d-8114-f99482135126">
+    <name>АкадемическийОтпуск</name>
+    <synonym>
+      <key>ru</key>
+      <value>Академический отпуск</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="fb69d858-d076-5e6f-940e-d8ce9ad96ac9">
+    <name>Выпущен</name>
+    <synonym>
+      <key>ru</key>
+      <value>Выпущен</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="b8277849-ae0f-54f8-b223-89124d2bba4f">
+    <name>Отчислен</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отчислен</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="1a5c1555-2ed6-5f8f-b8d5-9fa8a10baaa5">
+    <name>Переведен</name>
+    <synonym>
+      <key>ru</key>
+      <value>Переведен</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

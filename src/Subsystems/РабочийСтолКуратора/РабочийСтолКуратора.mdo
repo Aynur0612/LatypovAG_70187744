@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6031efcb-664d-5a88-b4ab-443147b038f3">
+  <name>РабочийСтолКуратора</name>
+  <synonym>
+    <key>ru</key>
+    <value>Рабочий стол куратора</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>DataProcessor.РабочийСтолКуратора</content>
+  <content>Document.ХарактеристикаСтудента</content>
+  <content>Catalog.ШаблоныФразХарактеристик</content>
+  <content>Catalog.АдресатыВыдачиХарактеристик</content>
+  <content>BusinessProcess.СогласованиеИВыдачаХарактеристикиСтудента</content>
+  <content>Task.ЗадачаПоВоспитательнойРаботе</content>
+  <content>Report.РеестрВыданныхХарактеристикСтудентов</content>
+  <content>Report.СводнаяВедомостьПосещаемостиИПропусков</content>
+  <content>Report.АнализУспеваемостиИАкадемическихЗадолженностей</content>
+  <content>Report.РейтингВоспитательнойИОбщественнойАктивности</content>
+  <content>Report.МониторингДисциплиныИПрофилактическойРаботы</content>
+</mdclass:Subsystem>

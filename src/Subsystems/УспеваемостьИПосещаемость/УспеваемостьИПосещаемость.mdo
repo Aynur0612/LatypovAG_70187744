@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1a501f8c-ccdf-5877-95e0-41dd9a56d191">
+  <name>УспеваемостьИПосещаемость</name>
+  <synonym>
+    <key>ru</key>
+    <value>Успеваемость и посещаемость</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>Catalog.УчебныеДисциплины</content>
+  <content>Catalog.УчебныеПериоды</content>
+  <content>Catalog.ПричиныПропусковЗанятий</content>
+  <content>Document.ВедомостьУчетаПосещаемости</content>
+  <content>Document.АттестационнаяВедомостьГруппы</content>
+  <content>Document.ВедомостьАкадемическихЗадолженностей</content>
+  <content>AccumulationRegister.УчетПосещаемостиИПропусков</content>
+  <content>InformationRegister.СводныеПоказателиУспеваемостиИЗадолженностей</content>
+  <content>Report.СводнаяВедомостьПосещаемостиИПропусков</content>
+  <content>Report.АнализУспеваемостиИАкадемическихЗадолженностей</content>
+  <content>Constant.ПорогКритическихПропусковЧасов</content>
+</mdclass:Subsystem>

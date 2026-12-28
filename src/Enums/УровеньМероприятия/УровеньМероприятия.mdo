@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a0ca48a9-d4eb-503f-8005-c88fd7210836">
+  <producedTypes>
+    <refType typeId="cd5e2a44-bd4a-5cb8-aa90-eb7cc0f75a61" valueTypeId="5b67b892-e789-5581-950d-a16877beb8c6"/>
+    <listType typeId="867c7990-5b29-590f-aa70-f2ffad62bddd" valueTypeId="0a97d09b-f634-5a29-a517-bba37c5675fc"/>
+    <managerType typeId="3a968d1a-24d2-5f7a-a0b4-5aba5801ae4d" valueTypeId="ada1212f-3033-56e2-a102-b13e1a489482"/>
+  </producedTypes>
+  <name>УровеньМероприятия</name>
+  <synonym>
+    <key>ru</key>
+    <value>Уровень воспитательного мероприятия</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="665c6a49-71a2-50bd-b443-1e7d14f84dc3">
+    <name>Групповой</name>
+    <synonym>
+      <key>ru</key>
+      <value>Групповой</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="c34b1ed9-24c8-5f82-8694-b8ab5965e8f7">
+    <name>Колледжный</name>
+    <synonym>
+      <key>ru</key>
+      <value>Колледжный</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="acf017a1-aa0e-5a15-aa65-280028a12cf8">
+    <name>Городской</name>
+    <synonym>
+      <key>ru</key>
+      <value>Городской</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="b4cfdeeb-8993-5dba-96a3-e830d282b593">
+    <name>Окружной</name>
+    <synonym>
+      <key>ru</key>
+      <value>Окружной</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="b2a1aa39-26e3-57c4-8e6a-e5ca2cabc750">
+    <name>Всероссийский</name>
+    <synonym>
+      <key>ru</key>
+      <value>Всероссийский</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

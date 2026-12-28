@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="da18af31-416e-539f-baae-14704e962978">
+  <name>ВоспитательнаяРабота</name>
+  <synonym>
+    <key>ru</key>
+    <value>Воспитательная работа</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>Catalog.ВидыВоспитательныхМероприятий</content>
+  <content>Catalog.ОбщественныеПоручения</content>
+  <content>Catalog.ТворческиеИСпортивныеОбъединения</content>
+  <content>Catalog.ВидыДисциплинарныхВзысканийИПоощрений</content>
+  <content>Document.ПротоколВоспитательногоМероприятия</content>
+  <content>Document.АктФиксацииДисциплинарногоНарушения</content>
+  <content>Document.ПротоколИндивидуальнойПрофилактическойРаботы</content>
+  <content>Document.АнкетаСоциальноПсихологическогоУчета</content>
+  <content>Document.ПротоколРодительскогоСобрания</content>
+  <content>Document.ПротоколКлассногоЧасаИИнструктажа</content>
+  <content>AccumulationRegister.РейтингВоспитательнойАктивности</content>
+  <content>AccumulationRegister.УчетДисциплинарныхЗамечанийИМер</content>
+  <content>InformationRegister.ПсихологоПедагогическийПрофильСтудентов</content>
+  <content>Report.РейтингВоспитательнойИОбщественнойАктивности</content>
+  <content>Report.МониторингДисциплиныИПрофилактическойРаботы</content>
+</mdclass:Subsystem>
