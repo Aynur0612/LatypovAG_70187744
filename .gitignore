@@ -1,4 +1,20 @@
+# 1C:Enterprise temporary and infobase files
 *.tmp
 *.log
 1Cv8.1CD
 1Cv8Tmp.*
+*.cfl
+1Cv8Log/
+1Cv8FTxt/
+1Cv8IntegSrvc/
+
+# 1C:EDT workspace and local build artifacts
+.metadata/
+.recommenders/
+RemoteSystemsTempFiles/
+build/
+*.cf
+*.cfe
+*.epf
+*.erf
+*.tsv
