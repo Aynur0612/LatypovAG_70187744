@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7698ff65-e262-5075-a6ba-cf69acd990cf">
+  <producedTypes>
+    <objectType typeId="215bbb41-3f3d-5224-927b-77c8b53bac42" valueTypeId="11fcd14e-b10e-5dcc-b53f-f71d689a4b9a"/>
+    <refType typeId="9a0bdf18-0d03-5914-a09b-8f149ef2b6e0" valueTypeId="31efac5c-6d85-5e89-a1c5-18f5b2a445b3"/>
+    <selectionType typeId="a2d4eddc-634b-545e-b394-58fa63e1a136" valueTypeId="231d3bb2-0a95-57f5-b854-e8b484e505b0"/>
+    <listType typeId="9ce39d1a-c771-57d5-91e6-ca61d88abbb5" valueTypeId="70a95391-b156-56c3-8dd6-06e79d5e5cd3"/>
+    <managerType typeId="4ed3e34c-c18d-5caf-ad53-6662e1325871" valueTypeId="88a9bd68-2bbf-50e3-9a3b-368049ef8236"/>
+  </producedTypes>
+  <name>СпециальностиИПрофессии</name>
+  <synonym>
+    <key>ru</key>
+    <value>Специальности и профессии СПО</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.СпециальностиИПрофессии.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.СпециальностиИПрофессии.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>150</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="35a9d764-8d80-536c-902d-bc79eb98e1f0">
+    <name>ШифрСпециальности</name>
+    <synonym>
+      <key>ru</key>
+      <value>Шифр специальности / профессии</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>30</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="f24cb4f9-6072-5f27-a4e7-71ccc263e5fa">
+    <name>Квалификация</name>
+    <synonym>
+      <key>ru</key>
+      <value>Присваиваемая квалификация</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>150</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="17fbb92a-d874-5586-8483-2fe2c7892357">
+    <name>СрокОбученияМесяцев</name>
+    <synonym>
+      <key>ru</key>
+      <value>Нормативный срок обучения (мес.)</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>3</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>

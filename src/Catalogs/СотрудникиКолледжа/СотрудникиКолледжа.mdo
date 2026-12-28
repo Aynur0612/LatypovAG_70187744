@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c3f2afd1-f523-5c11-9469-258baf802952">
+  <producedTypes>
+    <objectType typeId="643008d5-d9f4-5bb1-bc90-6b78b2a0d2e3" valueTypeId="f77a3240-7e7b-56f6-91d3-c26fb1c5b612"/>
+    <refType typeId="3fa38697-c30d-5e51-8f11-27e0f012a647" valueTypeId="4e1ecfc1-5adc-5eed-ad01-e8abe1ea090e"/>
+    <selectionType typeId="f29663c9-42d5-57e5-a9de-190840f08979" valueTypeId="ec46bc1f-b804-5159-9de4-eabe6004e59f"/>
+    <listType typeId="d51cadef-311b-57f3-88c8-723569021608" valueTypeId="8fd93e7a-9b38-54f3-b943-e0299402e0db"/>
+    <managerType typeId="4c8c0697-509d-59b5-9890-98b261e1ed90" valueTypeId="73d5e810-3fb0-5e8c-9531-62b21d6a28d8"/>
+  </producedTypes>
+  <name>СотрудникиКолледжа</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сотрудники и кураторы колледжа</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.СотрудникиКолледжа.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.СотрудникиКолледжа.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>150</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="2f596aed-708c-511f-95c8-f2b9feb433e0">
+    <name>Должность</name>
+    <synonym>
+      <key>ru</key>
+      <value>Должность сотрудника</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Должности</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="66f26528-82d5-5054-b945-03e9892a05b7">
+    <name>СтруктурноеПодразделение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Структурное подразделение</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.СтруктурныеПодразделения</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="537cb58c-4311-5d59-99e2-1965289722cf">
+    <name>КраткоеФИО</name>
+    <synonym>
+      <key>ru</key>
+      <value>Инициалы и фамилия для подписи</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>60</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="61874f2a-18c5-5024-92b0-0b0acf975b39">
+    <name>Телефон</name>
+    <synonym>
+      <key>ru</key>
+      <value>Рабочий телефон</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>40</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="cf19ecde-496a-50ed-9f3b-ad057c0938c3">
+    <name>ЭлектроннаяПочта</name>
+    <synonym>
+      <key>ru</key>
+      <value>Адрес электронной почты</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>100</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>

@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="694800b8-2611-5ac9-83dd-450758db4fbf">
+  <producedTypes>
+    <objectType typeId="4303c85b-77cf-5717-9f04-e09c4aac3b05" valueTypeId="c92e56ca-2541-573a-8c87-191bd2a06459"/>
+    <refType typeId="cac5da6f-a2d1-5446-83f7-9775c3b65ff1" valueTypeId="224a3aa6-1498-548e-87a7-4552319bb7f7"/>
+    <selectionType typeId="e64a056c-8fee-5008-81e0-3be6597085a8" valueTypeId="4472b575-291d-5a49-b929-bd324f742992"/>
+    <listType typeId="c1d344ef-50f1-5d96-8471-79e58d65f842" valueTypeId="b842af13-306e-5a71-ac8f-cd0e01ff42da"/>
+    <managerType typeId="d9bb3382-c4a7-5e24-8f8c-de53a06d9842" valueTypeId="d2bd6558-2f7a-56b6-a285-67e831e211f2"/>
+  </producedTypes>
+  <name>ПричиныПропусковЗанятий</name>
+  <synonym>
+    <key>ru</key>
+    <value>Причины пропусков учебных занятий</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ПричиныПропусковЗанятий.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.ПричиныПропусковЗанятий.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>150</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="d4648a95-d599-5d0d-b955-7f956822d122">
+    <name>УважительнаяПричина</name>
+    <synonym>
+      <key>ru</key>
+      <value>Уважительная причина</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="52f04183-1bcd-5c3e-b010-9f33ff2370ea">
+    <name>ТребуетПодтверждающийДокумент</name>
+    <synonym>
+      <key>ru</key>
+      <value>Требует подтверждающий документ</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="2075bdec-146c-5ad3-9631-c1c98ff71ff4">
+    <name>КодВТабеле</name>
+    <synonym>
+      <key>ru</key>
+      <value>Краткий код в ведомости</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>15</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>

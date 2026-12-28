@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e4b05108-5c87-55c4-941f-4567693d9b41">
+  <producedTypes>
+    <objectType typeId="42856915-9ba9-52df-b764-979b58a75462" valueTypeId="930cfbbe-b8ee-5a86-a25b-95f3e3e8cc6c"/>
+    <refType typeId="963cd4ab-f0a9-514e-a22f-92a25b28d5ea" valueTypeId="6992493e-7424-5a99-9bd4-e86109212b87"/>
+    <selectionType typeId="49a60f57-88f8-5fcc-ac37-f41fc79d807d" valueTypeId="f31a1acb-7675-5f04-93f1-3eb9c29a62f4"/>
+    <listType typeId="c8a14eff-1a38-5011-b548-99bbe6c0f8ba" valueTypeId="506553e4-2eb5-5e8f-9caf-6aa8aac151a5"/>
+    <managerType typeId="edc0202b-9bb6-5e97-8054-7d10e3de6e9e" valueTypeId="599018df-4b8c-5a26-a738-b14453cd975a"/>
+  </producedTypes>
+  <name>ОбщественныеПоручения</name>
+  <synonym>
+    <key>ru</key>
+    <value>Общественные поручения студентов</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ОбщественныеПоручения.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.ОбщественныеПоручения.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>150</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="e6fca272-a878-59ba-bb0c-1400c7aa9491">
+    <name>НаправлениеДеятельности</name>
+    <synonym>
+      <key>ru</key>
+      <value>Направление общественной работы</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>120</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="5834798c-0385-5b9e-97c0-17ca34b582f8">
+    <name>БаллЗаВыполнение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Рейтинговый балл за полугодие</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>5</precision>
+        <scale>1</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>

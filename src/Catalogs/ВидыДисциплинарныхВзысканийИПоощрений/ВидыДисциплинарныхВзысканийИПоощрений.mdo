@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3f9b03a3-7077-5f98-9436-b652977ba493">
+  <producedTypes>
+    <objectType typeId="d28d4ba9-8364-540a-b34d-1f13dc754b52" valueTypeId="d2d44094-5961-5b43-ad36-e16c6cdfa2df"/>
+    <refType typeId="45d43eb2-198b-576d-8998-28ec376f1e7a" valueTypeId="d6194ff2-2c84-5ce8-aaef-d3d0df428239"/>
+    <selectionType typeId="c2e2c0e0-f053-5c05-b48f-4896c3c457a4" valueTypeId="5d311786-75ae-5ce8-803f-4b83ee824349"/>
+    <listType typeId="8fd474de-78e2-5cb8-90c2-ccf6b1efb4e1" valueTypeId="42761c9f-933b-5aa7-adcc-5b3d04fc7fa2"/>
+    <managerType typeId="bd54d2f0-c0ba-5960-b76a-9e7be74bc5c7" valueTypeId="48b182c0-84f9-5be6-8f36-75611e157678"/>
+  </producedTypes>
+  <name>ВидыДисциплинарныхВзысканийИПоощрений</name>
+  <synonym>
+    <key>ru</key>
+    <value>Виды замечаний, взысканий и поощрений</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ВидыДисциплинарныхВзысканийИПоощрений.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.ВидыДисциплинарныхВзысканийИПоощрений.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>150</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="06ead086-61fb-55ba-90d9-e2d602697772">
+    <name>ТипВоздействия</name>
+    <synonym>
+      <key>ru</key>
+      <value>Тип педагогического воздействия</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>60</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="6d425a89-cb49-5f9b-8e24-a4eb33cfecb2">
+    <name>ВесовойКоэффициент</name>
+    <synonym>
+      <key>ru</key>
+      <value>Весовой коэффициент в рейтинге</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>5</precision>
+        <scale>1</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="7f2926ff-4a5c-5c1b-bda7-edfbc702126f">
+    <name>ТребуетУведомленияРодителей</name>
+    <synonym>
+      <key>ru</key>
+      <value>Требует уведомления родителей</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>

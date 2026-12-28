@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="12ae8734-8ae9-50b3-bb86-8ce0fd779d05">
+  <producedTypes>
+    <objectType typeId="71ebf321-fa88-583f-afd0-d8f6d3614aae" valueTypeId="97320354-82b9-5c46-88be-fd4263133056"/>
+    <refType typeId="68dc3517-3a3a-5824-b524-23745bb80871" valueTypeId="2909de21-3bcc-5a1c-8e0d-8a4d1220f415"/>
+    <selectionType typeId="bb6a66b4-b88f-500a-bf15-b4af20633363" valueTypeId="04907968-d3d4-53dd-b4db-f737b7265c37"/>
+    <listType typeId="53f0948c-7b7f-5e31-8f82-ff1107f5ebe9" valueTypeId="6d7a2e8c-9a84-5d71-a71e-5ca52f250e9b"/>
+    <managerType typeId="c1751fa4-12ed-5ad5-93f2-f816ae80453b" valueTypeId="952b9ea3-d38e-5d4d-a656-8385428b9601"/>
+  </producedTypes>
+  <name>АдресатыВыдачиХарактеристик</name>
+  <synonym>
+    <key>ru</key>
+    <value>Адресаты и места требования характеристик</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.АдресатыВыдачиХарактеристик.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.АдресатыВыдачиХарактеристик.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>150</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="97432e9f-5ce2-5cac-aa0e-890d006ba3bf">
+    <name>ТипОрганизации</name>
+    <synonym>
+      <key>ru</key>
+      <value>Тип запрашивающей организации</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>100</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="325bec8a-a19f-57a9-abae-64caac735243">
+    <name>ФормулировкаВПодвале</name>
+    <synonym>
+      <key>ru</key>
+      <value>Формулировка назначения в подвале бланка</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>220</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="740003cd-0308-50df-ad1f-4f3fe62c2970">
+    <name>ТребуетсяПечатьОтделения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Требуется гербовая печать / штамп отделения</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>
