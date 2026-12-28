@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5aaeb18c-f260-54e1-a0b2-d6c017ff4e19">
+  <producedTypes>
+    <objectType typeId="1b80a019-df9b-5860-b4de-456e889b774c" valueTypeId="31176307-138f-515c-8cb3-4bd3d54809ec"/>
+    <refType typeId="ff8ff778-705e-5f5c-862a-1ed84127d8f7" valueTypeId="a53fdb4a-e046-52d0-beeb-60f5632917d3"/>
+    <selectionType typeId="73e43117-3d3a-56bf-a9a0-ef12a180056f" valueTypeId="4dcafd33-c186-5b7c-a74c-6f5b40900716"/>
+    <listType typeId="cae499af-2897-5bf8-b64b-8ebb50922ddd" valueTypeId="a48f3ccc-8ade-56e5-8d0b-84de2a971e04"/>
+    <managerType typeId="be6cf18e-41e2-51b8-ad25-c58ab555247d" valueTypeId="11ab2b91-1010-5bc8-ada8-43dcff180f1f"/>
+  </producedTypes>
+  <name>ШаблоныФразХарактеристик</name>
+  <synonym>
+    <key>ru</key>
+    <value>Шаблоны текстовых формулировок характеристик</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ШаблоныФразХарактеристик.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.ШаблоныФразХарактеристик.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>150</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="473093f2-cf04-5e1a-aef9-2da7987f70f6">
+    <name>РазделХарактеристики</name>
+    <synonym>
+      <key>ru</key>
+      <value>Раздел документа характеристики</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>80</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="56ee9e00-efad-575d-8918-18c5cca8ba54">
+    <name>КодПрофиля</name>
+    <synonym>
+      <key>ru</key>
+      <value>Код оценочного профиля</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>60</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="aeca4054-d3ac-5728-a7c8-fafc5f7594fd">
+    <name>ТекстДляМужскогоПола</name>
+    <synonym>
+      <key>ru</key>
+      <value>Формулировка для мужского пола</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="28d395a9-83ea-5672-b672-54076c818f9b">
+    <name>ТекстДляЖенскогоПола</name>
+    <synonym>
+      <key>ru</key>
+      <value>Формулировка для женского пола</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>

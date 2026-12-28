@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="546468b6-a187-55a5-9ed3-d0e4af663caa">
+  <producedTypes>
+    <objectType typeId="dc375c11-35d5-554f-8783-fdd622da351a" valueTypeId="26a979c8-9c79-5eae-be51-21c2993efaa4"/>
+    <refType typeId="034e695c-f767-5f26-a447-8937d9680b6a" valueTypeId="5f89c872-adae-5d71-a06c-b2a6b32a5eed"/>
+    <selectionType typeId="b0bb4f20-832a-5aac-b983-09bb0978e20f" valueTypeId="d3d7fdfb-4dd0-5164-bde9-1ef292c2cafc"/>
+    <listType typeId="24561398-05bd-5c9e-8176-22bb8b6a2a08" valueTypeId="c609e334-0716-525b-98b5-df4183656d0c"/>
+    <managerType typeId="2c734821-60a7-5f2d-ba71-5b3ce2711494" valueTypeId="6d3fae32-eadc-59c3-9bb1-3eb3b1345f1f"/>
+  </producedTypes>
+  <name>ТворческиеИСпортивныеОбъединения</name>
+  <synonym>
+    <key>ru</key>
+    <value>Кружки, секции и ВПК колледжа</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ТворческиеИСпортивныеОбъединения.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.ТворческиеИСпортивныеОбъединения.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>150</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="6712c390-2e3b-5c24-94ac-b3ef78d23651">
+    <name>РуководительОбъединения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Руководитель объединения</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.СотрудникиКолледжа</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="093c4af8-7ca3-5a53-9b42-65773b5207cd">
+    <name>РасписаниеЗанятий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Расписание занятий</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>150</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="62c86035-ad9a-5ba6-8fc7-ee939b5b3870">
+    <name>МестоПроведения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Место проведения занятий</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>150</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>

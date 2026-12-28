@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="92b7b777-1f1b-5274-9c41-ca7650e3a808">
+  <producedTypes>
+    <objectType typeId="090ac44e-9863-57b1-942f-3768535676f7" valueTypeId="2a40b602-6c5e-59e8-b48d-37af96c2043e"/>
+    <refType typeId="b7cf814b-de4a-5736-8d2b-d3ccea31f3af" valueTypeId="95605f70-3b08-5f6f-a62c-701a0c6deef3"/>
+    <selectionType typeId="2ac7f713-9b86-5094-b53a-45fcb530c0ae" valueTypeId="5874a16a-3c62-5c21-93e9-dd705cc35bc3"/>
+    <listType typeId="e98c098c-2b70-5f7d-8449-0d7ccfc230e0" valueTypeId="b43d9332-4e8e-5f5a-8287-4d2f7e0b6625"/>
+    <managerType typeId="f1ade74c-de08-5ea5-b1dd-da10a4c8a1a4" valueTypeId="eb7ca56d-29a4-5b06-a6dc-e6000e459b3e"/>
+  </producedTypes>
+  <name>УчебныеГруппы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Учебные группы</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.УчебныеГруппы.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.УчебныеГруппы.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>150</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="09ff2630-fc14-55be-b07f-48e24f907240">
+    <name>СтруктурноеПодразделение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Структурное подразделение</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.СтруктурныеПодразделения</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="27d6735e-0bf3-5bae-96b0-fc54cf9c4c6a">
+    <name>Специальность</name>
+    <synonym>
+      <key>ru</key>
+      <value>Специальность / профессия</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.СпециальностиИПрофессии</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="441e4324-1c1c-5592-a1dc-dccfb9c70ca8">
+    <name>Курс</name>
+    <synonym>
+      <key>ru</key>
+      <value>Курс обучения</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>2</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="dd36aac8-4dbd-5c2b-be05-b548ca4c6634">
+    <name>Куратор</name>
+    <synonym>
+      <key>ru</key>
+      <value>Куратор учебной группы</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.СотрудникиКолледжа</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="e04c3c8c-ee2e-52a8-a8a0-8e62b850ba53">
+    <name>ГодНабора</name>
+    <synonym>
+      <key>ru</key>
+      <value>Год набора</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>4</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="db3c92dd-e816-5a22-bf4b-a35a5637fb6c">
+    <name>ФормаОбучения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма обучения</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>50</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>

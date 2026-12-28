@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="04b2ed0b-2b48-51eb-ae3a-077b68258bc1">
+  <producedTypes>
+    <objectType typeId="f2dd363a-a734-54db-aabe-3180af74658f" valueTypeId="b1ac2717-6de2-5e43-a21b-80934ca63990"/>
+    <refType typeId="bb5649bc-a99f-5230-ba05-471737189b3a" valueTypeId="5f333f22-4255-56fe-9cdb-2068e70d382e"/>
+    <selectionType typeId="37b1e7ae-e402-5b94-8b90-95748a198db7" valueTypeId="590fac8c-7914-5bdf-aed6-b4ae484756bd"/>
+    <listType typeId="77880945-82fb-596f-8145-9fe4b479c431" valueTypeId="a185e14a-bc34-5d5e-83f6-db5f8ac7a9ec"/>
+    <managerType typeId="afdb0c1f-949d-50dc-88dc-f6ac297adf8e" valueTypeId="652ad01f-25fd-5602-a81f-3b580ef9ac65"/>
+  </producedTypes>
+  <name>СтруктурныеПодразделения</name>
+  <synonym>
+    <key>ru</key>
+    <value>Структурные подразделения колледжа</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.СтруктурныеПодразделения.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.СтруктурныеПодразделения.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <hierarchical>true</hierarchical>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>150</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="acd8728e-09b4-55be-b205-8861c0096651">
+    <name>РуководительПодразделения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Руководитель подразделения</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>120</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="eb6b38ce-0ec9-5216-8705-fd35a6bcb2d3">
+    <name>АдресКорпуса</name>
+    <synonym>
+      <key>ru</key>
+      <value>Адрес учебного корпуса</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>150</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="c68051f6-96eb-58c6-a5dd-fe7577bd0f9f">
+    <name>Телефон</name>
+    <synonym>
+      <key>ru</key>
+      <value>Контактный телефон</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>40</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>
