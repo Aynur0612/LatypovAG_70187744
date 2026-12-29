@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f57f0b6a-ab32-53be-a18b-67e70a9256dd">
+  <name>ИнициализацияТестовыхДанныхСПК</name>
+  <synonym>
+    <key>ru</key>
+    <value>Инициализация тестовых данных СПК</value>
+  </synonym>
+  <server>true</server>
+  <serverCall>true</serverCall>
+  <privileged>true</privileged>
+</mdclass:CommonModule>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="badd8e04-4b62-5d08-a734-22a0f9fdf66b">
+  <name>ФормированиеХарактеристикСПКСервер</name>
+  <synonym>
+    <key>ru</key>
+    <value>Формирование характеристик СПК (сервер)</value>
+  </synonym>
+  <server>true</server>
+  <serverCall>true</serverCall>
+  <privileged>true</privileged>
+</mdclass:CommonModule>

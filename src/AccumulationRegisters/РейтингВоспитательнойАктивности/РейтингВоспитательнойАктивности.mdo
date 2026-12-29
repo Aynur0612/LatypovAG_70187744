@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccumulationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4f6ef126-0f85-5509-b6d8-49d2762b11cb">
+  <producedTypes>
+    <selectionType typeId="e3a11616-d34d-50ef-985f-54af2a765e23" valueTypeId="ba02bd4d-9f7f-5deb-8d61-f5b695dd412b"/>
+    <listType typeId="103ff1bf-6532-5816-a434-ca560ed41258" valueTypeId="fcd2e9c4-c2c7-5c65-9e3b-b23aa337c700"/>
+    <managerType typeId="2ab7204d-7e8d-548a-95e2-ebc5ceb20b70" valueTypeId="b790f5a7-e138-55a6-90f3-3edd4e07493c"/>
+    <recordSetType typeId="f2413f61-6d6a-52fe-b882-a04e9cc67427" valueTypeId="d0fc8bca-84b6-55ca-9d07-a2ad7880f925"/>
+    <recordKeyType typeId="e5ee64d3-7e2e-5d5a-ab31-4bace6ee7c8f" valueTypeId="0dfbb566-8670-5ce1-a530-424c7ce50a1f"/>
+    <recordType typeId="c0539349-14e0-50bd-b65c-e4515ae35001" valueTypeId="5c5500fe-fbb9-530b-9631-69afd9153137"/>
+  </producedTypes>
+  <name>РейтингВоспитательнойАктивности</name>
+  <synonym>
+    <key>ru</key>
+    <value>Рейтинг воспитательной и общественной активности</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="7ba41fa3-9390-58eb-acde-4b3284b0299a">
+    <name>БаллыАктивности</name>
+    <synonym>
+      <key>ru</key>
+      <value>Баллы воспитательной активности</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>8</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <resources uuid="ec46b5af-8e98-5580-9a7e-aa9407562d3a">
+    <name>КоличествоМероприятий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество мероприятий</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>6</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <dimensions uuid="da685219-0a47-5564-bd28-3b31c62387ef">
+    <name>Студент</name>
+    <synonym>
+      <key>ru</key>
+      <value>Студент</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Студенты</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+  <dimensions uuid="787ab405-1593-5d6b-8a5a-47fb29ffaff0">
+    <name>УчебнаяГруппа</name>
+    <synonym>
+      <key>ru</key>
+      <value>Учебная группа</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.УчебныеГруппы</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+  <dimensions uuid="c4564c46-c7d5-5227-acb9-70e14392394a">
+    <name>ВидМероприятия</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вид воспитательного мероприятия</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ВидыВоспитательныхМероприятий</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+  <dimensions uuid="8bd5fc82-abce-5115-8d25-1e07f86b87e6">
+    <name>УровеньМероприятия</name>
+    <synonym>
+      <key>ru</key>
+      <value>Уровень мероприятия</value>
+    </synonym>
+    <type>
+      <types>EnumRef.УровеньМероприятия</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+</mdclass:AccumulationRegister>

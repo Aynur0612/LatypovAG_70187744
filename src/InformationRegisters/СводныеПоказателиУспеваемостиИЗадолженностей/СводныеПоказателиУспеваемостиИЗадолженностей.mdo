@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="bbe13b7a-0ca7-507d-8acc-961795fbc910">
+  <producedTypes>
+    <selectionType typeId="dbaad56b-c4af-52b3-8c3e-6d547a8ab2fe" valueTypeId="f9d00c9b-e14c-57a4-9292-a44cdc97acac"/>
+    <listType typeId="67c6859e-6814-51a4-b5e0-e4be413a8ac8" valueTypeId="0285a53a-139e-5050-a113-51e3b8f3b447"/>
+    <managerType typeId="3533f22a-f3e8-5aa6-a22a-21750cbdb3b9" valueTypeId="e803f18f-9ae9-5eab-9fad-152fa8b583b6"/>
+    <recordSetType typeId="03849eba-31eb-5f0e-8bf7-b31fc0637589" valueTypeId="4bcf9b8c-6acf-56a5-9f67-7ba3c478234f"/>
+    <recordKeyType typeId="d760fdbb-de7a-5e29-9ccb-7f032e90d11d" valueTypeId="9e25579f-9964-5ea7-9820-579190f2fb9f"/>
+    <recordType typeId="5217b7f6-8367-5dee-8fa1-cedac32a6607" valueTypeId="b6a397ab-63b8-5108-b884-21389d4dfd9e"/>
+    <recordManagerType typeId="95be7364-68be-5e64-904d-14d703e99ba4" valueTypeId="abd9e8d7-5257-5d2b-8385-e286ea7890eb"/>
+  </producedTypes>
+  <name>СводныеПоказателиУспеваемостиИЗадолженностей</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сводные показатели успеваемости и задолженностей</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <writeMode>RecorderSubordinate</writeMode>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="7cc756be-775b-587c-99b0-1f6edc23e2cf">
+    <name>СреднийБалл</name>
+    <synonym>
+      <key>ru</key>
+      <value>Средний балл за полугодие</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>4</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="aa6cd522-52b7-5172-86a7-e6a90d251c8e">
+    <name>ОценкаПоДисциплине</name>
+    <synonym>
+      <key>ru</key>
+      <value>Итоговая оценка по дисциплине</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>2</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="5dcd8935-19ba-591f-bd9a-0b3625a1a08d">
+    <name>НеАттестован</name>
+    <synonym>
+      <key>ru</key>
+      <value>Признак академической задолженности</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="ac8e9a04-7e4b-5904-96cd-aac5dac1b3b0">
+    <name>Студент</name>
+    <synonym>
+      <key>ru</key>
+      <value>Студент</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Студенты</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="57ef656f-ed72-5396-9c13-05f5e75b1f65">
+    <name>УчебныйПериод</name>
+    <synonym>
+      <key>ru</key>
+      <value>Учебный период</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.УчебныеПериоды</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="5144f8dc-398e-53ed-be30-5aa597a9464b">
+    <name>УчебнаяДисциплина</name>
+    <synonym>
+      <key>ru</key>
+      <value>Учебная дисциплина</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.УчебныеДисциплины</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="8e312760-1d05-590d-bd37-99842bfde94e">
+    <name>Курс</name>
+    <synonym>
+      <key>ru</key>
+      <value>Курс обучения</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>2</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

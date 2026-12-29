@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccumulationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ceaff8b9-e205-5252-b33e-ddd55bdf1668">
+  <producedTypes>
+    <selectionType typeId="fb33ac40-af30-5fd0-880f-9a9c52321594" valueTypeId="2bda4905-416b-5f8f-b522-2deacb8b428e"/>
+    <listType typeId="96bc50bd-446d-5229-a659-74258b7b5039" valueTypeId="226e6d04-059f-56fd-941e-ccee8830bb45"/>
+    <managerType typeId="c0c662fe-1919-5979-bcc1-dac946f1b760" valueTypeId="bbcb5223-64f3-5b48-8d00-b07d077420cc"/>
+    <recordSetType typeId="0df19db6-9080-54ed-b254-95746092d378" valueTypeId="eb94d060-0962-579d-bdca-bdd9db75fca9"/>
+    <recordKeyType typeId="ae819f4c-5ba3-549d-8a30-878ce1e7806b" valueTypeId="6fcd3d9b-f067-5fb3-adeb-d660a931267a"/>
+    <recordType typeId="3cf4d3cc-30a2-5038-a121-b9f22e2a7dc2" valueTypeId="71b5b197-7ff8-5f54-860c-dd6180571c0c"/>
+  </producedTypes>
+  <name>УчетПосещаемостиИПропусков</name>
+  <synonym>
+    <key>ru</key>
+    <value>Учет посещаемости и пропусков занятий</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <registerType>Turnovers</registerType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="1caef648-dc01-5727-9c0e-68a6646f1d21">
+    <name>ЧасыПропусковВсего</name>
+    <synonym>
+      <key>ru</key>
+      <value>Часы пропусков всего</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>8</precision>
+        <scale>1</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <resources uuid="7edc9847-9f6b-5fb7-9e50-4c291a616d23">
+    <name>ЧасыБезУважительнойПричины</name>
+    <synonym>
+      <key>ru</key>
+      <value>Часы пропусков без уважительной причины</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>8</precision>
+        <scale>1</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <resources uuid="e91b7ed7-5fe3-52a6-b4e3-9f98c52f65c2">
+    <name>КоличествоОпозданий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество опозданий</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>6</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <dimensions uuid="45306cf5-bebd-5ed2-a366-ec939736fca9">
+    <name>Студент</name>
+    <synonym>
+      <key>ru</key>
+      <value>Студент</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Студенты</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+  <dimensions uuid="a2857d5b-e13b-5a11-a516-c9dc2e22c91e">
+    <name>УчебнаяГруппа</name>
+    <synonym>
+      <key>ru</key>
+      <value>Учебная группа</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.УчебныеГруппы</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+  <dimensions uuid="f3f42d74-eea0-5fbc-ae62-21df89f00451">
+    <name>УчебныйПериод</name>
+    <synonym>
+      <key>ru</key>
+      <value>Учебный период</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.УчебныеПериоды</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+  <dimensions uuid="fc6eca46-0052-569b-b3ef-84c3e707f34e">
+    <name>УважительнаяПричина</name>
+    <synonym>
+      <key>ru</key>
+      <value>Уважительная причина</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+  <dimensions uuid="39b157ad-3e03-56a3-aa13-e0002a105e5d">
+    <name>Курс</name>
+    <synonym>
+      <key>ru</key>
+      <value>Курс обучения</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>2</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+</mdclass:AccumulationRegister>

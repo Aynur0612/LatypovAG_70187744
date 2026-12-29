@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3d6e07c5-ec6e-5121-aa75-8c0071e5b7cb">
+  <producedTypes>
+    <selectionType typeId="f3a47fb3-4de0-57ee-ae19-5b4e059bb622" valueTypeId="471c2d5a-3b33-5afd-abc3-2bd2e16c9ab9"/>
+    <listType typeId="1e150c94-4dff-5377-aa63-9d73a55141de" valueTypeId="3fcb7d5b-1900-50f8-a36a-f5ed919f899b"/>
+    <managerType typeId="40173052-957d-5365-99fe-02cc392ae199" valueTypeId="dcf77364-f728-5a03-ae09-9df0db361255"/>
+    <recordSetType typeId="e67eb835-a245-5fe8-8d0b-de26b9932318" valueTypeId="a447219d-d301-5b85-b5ec-9d759df9a125"/>
+    <recordKeyType typeId="35a0dcc7-e457-5d21-a529-031859e7e11e" valueTypeId="9f0b61aa-ab22-5390-89ba-0a39917bd4a7"/>
+    <recordType typeId="46917f47-1b79-5af4-bc49-2a726485a3be" valueTypeId="b5d1f65e-95a1-534c-b5f2-507bd458201c"/>
+    <recordManagerType typeId="09b924d8-7eed-5fd4-b067-39cf1832ea8a" valueTypeId="69dd8336-621f-5c50-bbdc-8d6da354222a"/>
+  </producedTypes>
+  <name>ПсихологоПедагогическийПрофильСтудентов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Психолого-педагогический профиль студентов</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <writeMode>RecorderSubordinate</writeMode>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="f7cc92d2-b302-5ec1-806a-ca569565675f">
+    <name>ПсихологическаяХарактеристика</name>
+    <synonym>
+      <key>ru</key>
+      <value>Психологическая характеристика</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <resources uuid="15fc9104-5638-5f15-b843-fb792773035a">
+    <name>ОтношениеКВреднымПривычкам</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отношение к вредным привычкам</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <resources uuid="08c20138-3602-5940-be23-9657fdcb7e68">
+    <name>ВзаимоотношенияВСемье</name>
+    <synonym>
+      <key>ru</key>
+      <value>Взаимоотношения в семье</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <resources uuid="63eb4db4-b36a-5751-980e-2ee14745bc6b">
+    <name>ДополнительныеСведенияИВПК</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дополнительные сведения и участие в ВПК</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <resources uuid="eb22e798-2a9a-5135-ae5c-67c12aefffdd">
+    <name>ПроведеннаяПрофилактическаяРабота</name>
+    <synonym>
+      <key>ru</key>
+      <value>Проведенная индивидуальная профилактическая работа</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <dimensions uuid="6c88252e-a00b-5c62-baee-a31d0a31cf05">
+    <name>Студент</name>
+    <synonym>
+      <key>ru</key>
+      <value>Студент</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Студенты</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

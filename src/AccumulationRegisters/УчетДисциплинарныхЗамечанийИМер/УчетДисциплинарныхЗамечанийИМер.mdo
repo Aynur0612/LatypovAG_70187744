@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccumulationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="02112760-2b26-5ba3-a1b3-0f95653bc51a">
+  <producedTypes>
+    <selectionType typeId="628ada1b-f417-5d72-bc5b-230c7d53d828" valueTypeId="63b30944-854d-5a7c-b6aa-4f64eeeebf5d"/>
+    <listType typeId="5dc80dc2-3a22-57ac-bbc9-b9bcfcbc7eb7" valueTypeId="8dd7812f-0c2f-5244-a1e9-fc4aa933df35"/>
+    <managerType typeId="b86e3485-e5be-570d-a755-63997e275c1b" valueTypeId="8b281790-8840-559b-83c4-0a0ee8c7983d"/>
+    <recordSetType typeId="46cd6986-9736-5a4c-b507-7ea5c3b06147" valueTypeId="e2678117-abcb-5bb0-9cae-19d23cfe5cb4"/>
+    <recordKeyType typeId="b3660ccb-472c-5d46-b13a-2aa968d35dad" valueTypeId="fba80cf0-ab7d-548e-acb6-075a03acfbfe"/>
+    <recordType typeId="622abca7-99c0-5fef-bed9-ff3f3c10c7d0" valueTypeId="854cf42a-17cb-57e9-981a-2cb0dc66f94c"/>
+  </producedTypes>
+  <name>УчетДисциплинарныхЗамечанийИМер</name>
+  <synonym>
+    <key>ru</key>
+    <value>Учет дисциплинарных замечаний и профилактических мер</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <registerType>Turnovers</registerType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="0f902eaa-17e2-5cf3-9b1b-7179581f213e">
+    <name>КоличествоЗамечаний</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество дисциплинарных замечаний</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>6</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <resources uuid="92d81bb4-c380-5f6e-9bc8-1632c484dad4">
+    <name>КоличествоПрофилактическихБесед</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество профилактических бесед</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>6</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <resources uuid="9688ec00-100e-5b6d-b541-1f48c817786a">
+    <name>ШтрафныеБаллыДисциплины</name>
+    <synonym>
+      <key>ru</key>
+      <value>Штрафные баллы дисциплины</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>8</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <dimensions uuid="711c222d-be70-5171-a93f-cc87143fb906">
+    <name>Студент</name>
+    <synonym>
+      <key>ru</key>
+      <value>Студент</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Студенты</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+  <dimensions uuid="74867484-456e-5ac8-868b-81bf3b2ac1c7">
+    <name>УчебнаяГруппа</name>
+    <synonym>
+      <key>ru</key>
+      <value>Учебная группа</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.УчебныеГруппы</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+  <dimensions uuid="5d8b74ce-af60-5cec-a42e-19de5b8fcb34">
+    <name>ВидЗамечания</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вид замечания / профилактической меры</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ВидыДисциплинарныхВзысканийИПоощрений</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+</mdclass:AccumulationRegister>
