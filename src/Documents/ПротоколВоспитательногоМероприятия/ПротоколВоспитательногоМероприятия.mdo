@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5551fce4-e0cc-5b4a-b7c3-1316b896ea0e">
+  <producedTypes>
+    <objectType typeId="990f5056-c332-54d4-812b-aa9d93d6efea" valueTypeId="e9966756-40f2-52b4-96f2-c9dfb92ddea8"/>
+    <refType typeId="bb91c146-4f52-5553-8efc-9359a385a781" valueTypeId="04437544-f341-5af5-a5f8-499dcb415490"/>
+    <selectionType typeId="d3b510c0-9974-5cd5-ade6-d48fa36cf202" valueTypeId="35ff3144-e888-5f29-8142-ec93cd9e63af"/>
+    <listType typeId="0f82457d-ff4f-575d-85b8-a4743d525022" valueTypeId="fca8c793-4924-53a8-9f27-be5ef79a0434"/>
+    <managerType typeId="e5a0c123-3093-5c3d-8281-fe626b1c6f7f" valueTypeId="cc8ae2c8-5532-5c9e-9183-cf8c592e54e8"/>
+  </producedTypes>
+  <name>ПротоколВоспитательногоМероприятия</name>
+  <synonym>
+    <key>ru</key>
+    <value>Протокол участия в воспитательном мероприятии</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.ПротоколВоспитательногоМероприятия.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <registerRecords>AccumulationRegister.РейтингВоспитательнойАктивности</registerRecords>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <attributes uuid="8081c9bc-15a4-5225-89ea-fa96befce455">
+    <name>ВидМероприятия</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вид воспитательного мероприятия</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ВидыВоспитательныхМероприятий</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="48e6878c-af77-5d67-b1a4-7e5ffbd4f01f">
+    <name>УровеньМероприятия</name>
+    <synonym>
+      <key>ru</key>
+      <value>Уровень мероприятия</value>
+    </synonym>
+    <type>
+      <types>EnumRef.УровеньМероприятия</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="231538af-1f75-53b5-af74-478ae5f57860">
+    <name>Ответственный</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ответственный сотрудник</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.СотрудникиКолледжа</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <tabularSections uuid="5b73db0f-e9fb-5cf8-bf1a-f2fdfbd81a14">
+    <producedTypes>
+      <objectType typeId="c4dfc31f-c02d-5940-9c00-572a2f8a645d" valueTypeId="08012c87-7749-5d66-b9ae-45578f039197"/>
+      <rowType typeId="d817fdc7-76af-570e-8cbb-982fbb03e6c3" valueTypeId="b2d9adc3-32fb-5c35-b07e-5eae544d08f0"/>
+    </producedTypes>
+    <name>УчастникиМероприятия</name>
+    <synonym>
+      <key>ru</key>
+      <value>Участники мероприятия</value>
+    </synonym>
+    <attributes uuid="8747b997-52fc-57cf-a684-aa622188a52b">
+      <name>Студент</name>
+      <synonym>
+        <key>ru</key>
+        <value>Студент</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.Студенты</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="3bc11ad0-3185-5a56-91d2-e63e4f751f3e">
+      <name>УчебнаяГруппа</name>
+      <synonym>
+        <key>ru</key>
+        <value>Учебная группа</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.УчебныеГруппы</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="e3048df6-c99b-52a6-8c3d-6d110517a644">
+      <name>НачисленоБаллов</name>
+      <synonym>
+        <key>ru</key>
+        <value>Начислено рейтинговых баллов</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>6</precision>
+          <scale>2</scale>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="db2207b2-ec85-5c34-a718-049836f0ce36">
+      <name>РезультатУчастия</name>
+      <synonym>
+        <key>ru</key>
+        <value>Роль и результат участия</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>150</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+</mdclass:Document>

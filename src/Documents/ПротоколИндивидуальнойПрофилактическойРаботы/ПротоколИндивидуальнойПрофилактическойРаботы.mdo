@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4dc6dbac-70e6-5f00-9bf6-1c63f5cc177c">
+  <producedTypes>
+    <objectType typeId="0d4a632c-2891-5d68-9b87-05d2ab375d16" valueTypeId="8e5184b6-6652-5ea2-a4e0-9ae00118ec34"/>
+    <refType typeId="f11f22da-cb75-5115-b95d-cfb021f867a3" valueTypeId="4404eed5-a45c-589a-b643-35287f6c7394"/>
+    <selectionType typeId="274cae21-5ee1-525d-9abb-164dd89a3d2c" valueTypeId="30d405db-1833-541e-aa36-0c5d5c23af86"/>
+    <listType typeId="f25850ac-ce1c-5783-b59b-efb349be881e" valueTypeId="3def5a6f-e0a8-527f-9e7b-10be5de05ccb"/>
+    <managerType typeId="7ae03e33-a3c0-57ec-8d93-903cf31fd4dc" valueTypeId="3e8f43fe-af28-52b7-9812-adc97d967b7a"/>
+  </producedTypes>
+  <name>ПротоколИндивидуальнойПрофилактическойРаботы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Протокол индивидуальной профилактической работы</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.ПротоколИндивидуальнойПрофилактическойРаботы.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <registerRecords>AccumulationRegister.УчетДисциплинарныхЗамечанийИМер</registerRecords>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <attributes uuid="2852d18a-6306-528d-88ab-1ff7dda1d699">
+    <name>Студент</name>
+    <synonym>
+      <key>ru</key>
+      <value>Студент</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Студенты</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="3211c315-f46a-5f35-8c57-da33c11023d0">
+    <name>УчебнаяГруппа</name>
+    <synonym>
+      <key>ru</key>
+      <value>Учебная группа</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.УчебныеГруппы</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="98119bd3-a965-5d58-a649-a69f8d58e8c7">
+    <name>ВидЗамечания</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основание профилактической работы</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ВидыДисциплинарныхВзысканийИПоощрений</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="5976bd59-924c-5a2a-a102-e3c1ab654bb6">
+    <name>Куратор</name>
+    <synonym>
+      <key>ru</key>
+      <value>Куратор группы</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.СотрудникиКолледжа</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="096e0afe-58bf-54a9-819a-26af3aae3a98">
+    <name>СодержаниеПроведеннойРаботы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Содержание проведенной профилактической работы</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Document>

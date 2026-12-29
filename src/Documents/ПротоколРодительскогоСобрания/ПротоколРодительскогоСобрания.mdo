@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3cd89d82-0352-5d0f-8415-bcdfa235c9d0">
+  <producedTypes>
+    <objectType typeId="523335c6-5ad2-51e7-950d-c31578806953" valueTypeId="4da245c4-b964-5f33-9009-998c0bf3240c"/>
+    <refType typeId="24456413-4863-5f8a-80a5-d90d56daeeed" valueTypeId="e8b109fe-35db-5fac-821c-bdb659b24205"/>
+    <selectionType typeId="0ae1a3cc-8361-5730-b859-82d1ce5113f6" valueTypeId="14ad198b-b5d7-57c8-8cfc-e6e1a86f42db"/>
+    <listType typeId="d466d930-31d2-5a43-9c5b-79f75e262a3f" valueTypeId="e94350c2-d400-559a-bee1-115cdf9c03db"/>
+    <managerType typeId="42b41b8a-ca57-5e6b-a792-75d8b76933e5" valueTypeId="53cbada0-de1a-54f0-ab89-0057f657629d"/>
+  </producedTypes>
+  <name>ПротоколРодительскогоСобрания</name>
+  <synonym>
+    <key>ru</key>
+    <value>Протокол родительского собрания группы</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.ПротоколРодительскогоСобрания.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <registerRecords>AccumulationRegister.УчетДисциплинарныхЗамечанийИМер</registerRecords>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <attributes uuid="4a0cac9f-8a73-51f6-9878-b000f941a78d">
+    <name>УчебнаяГруппа</name>
+    <synonym>
+      <key>ru</key>
+      <value>Учебная группа</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.УчебныеГруппы</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="5b45e2a6-d21d-58f8-9810-535fd1a2c1bc">
+    <name>Куратор</name>
+    <synonym>
+      <key>ru</key>
+      <value>Куратор группы</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.СотрудникиКолледжа</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="ee978fd3-e192-585f-bc73-ca8a33edf218">
+    <name>ТемаСобрания</name>
+    <synonym>
+      <key>ru</key>
+      <value>Повестка родительского собрания</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <tabularSections uuid="ddaf4946-e839-5a94-9060-6fadfc3e7e63">
+    <producedTypes>
+      <objectType typeId="0af29f56-770f-5079-b079-29d91716aed1" valueTypeId="c88a4635-2879-5f1e-a65e-c5c6deb2318c"/>
+      <rowType typeId="e58ad2e1-3058-5635-91bd-2b3375d92f63" valueTypeId="467600fc-f1ad-5273-8cf2-1d92911df154"/>
+    </producedTypes>
+    <name>ПрисутствиеРодителей</name>
+    <synonym>
+      <key>ru</key>
+      <value>Присутствие родителей</value>
+    </synonym>
+    <attributes uuid="2332e0de-56ec-51b4-a093-b0dd27433aac">
+      <name>Студент</name>
+      <synonym>
+        <key>ru</key>
+        <value>Студент</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.Студенты</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="5caf080e-1062-520a-bb34-d2c8dd3e41c7">
+      <name>ВидЗамечания</name>
+      <synonym>
+        <key>ru</key>
+        <value>Обсужденный вопрос</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.ВидыДисциплинарныхВзысканийИПоощрений</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="6a97b457-bda1-56b4-9634-6ba4fc6bd097">
+      <name>ПроведенаИндивидуальнаяБеседа</name>
+      <synonym>
+        <key>ru</key>
+        <value>Проведена индивидуальная беседа</value>
+      </synonym>
+      <type>
+        <types>Boolean</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+</mdclass:Document>

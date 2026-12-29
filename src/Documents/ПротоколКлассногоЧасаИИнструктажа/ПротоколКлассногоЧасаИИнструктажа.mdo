@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1c38ab6d-0cef-573c-9f5c-e3716c6ceea2">
+  <producedTypes>
+    <objectType typeId="9c70cecc-b25a-520e-bb8f-44d1a1491bc4" valueTypeId="09e6b491-92f8-5efe-92ff-2df46da83f5a"/>
+    <refType typeId="ea2c0325-6e5c-5a81-a1dc-a60002b23757" valueTypeId="6b5d7914-46ce-5f08-8b1d-f9ef2c001e69"/>
+    <selectionType typeId="37b42093-1dfd-5a8d-b334-f1034ec6a1dd" valueTypeId="ee6e824a-9b5b-53f3-903b-8493bc5ce543"/>
+    <listType typeId="5fe7fc95-844e-5981-87e3-63c14eb8a02f" valueTypeId="7d9a0551-b8da-531f-ab3d-8d4a66d7c9dd"/>
+    <managerType typeId="fd93d924-b396-52ce-b5b6-cb75d5e8e327" valueTypeId="3fafb6c2-770d-5178-a414-55895ad4d258"/>
+  </producedTypes>
+  <name>ПротоколКлассногоЧасаИИнструктажа</name>
+  <synonym>
+    <key>ru</key>
+    <value>Протокол классного часа и инструктажа по ТБ</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.ПротоколКлассногоЧасаИИнструктажа.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <registerRecords>AccumulationRegister.РейтингВоспитательнойАктивности</registerRecords>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <attributes uuid="7ca581fb-0fd3-5df3-92f4-344cef8524a5">
+    <name>УчебнаяГруппа</name>
+    <synonym>
+      <key>ru</key>
+      <value>Учебная группа</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.УчебныеГруппы</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="b44c5c54-fd3a-58ad-aa13-93eb93054416">
+    <name>ВидМероприятия</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вид воспитательного мероприятия</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ВидыВоспитательныхМероприятий</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="6bca6d77-5717-5bb2-9659-2d2b9d276447">
+    <name>Куратор</name>
+    <synonym>
+      <key>ru</key>
+      <value>Куратор группы</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.СотрудникиКолледжа</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="7707307f-f39b-5889-a833-adb158e67138">
+    <name>ТемаКлассногоЧаса</name>
+    <synonym>
+      <key>ru</key>
+      <value>Тема классного часа / инструктажа</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <tabularSections uuid="abf76cbe-4676-580f-b638-0c13349a2ef1">
+    <producedTypes>
+      <objectType typeId="41e24bc3-a952-53d0-979e-4bafc24f3306" valueTypeId="c715a069-ab54-5646-b7fb-ea72561dfd05"/>
+      <rowType typeId="d072676b-b52d-5b7f-a0b5-555c3807ee5c" valueTypeId="df1b3ad0-07a4-5d52-aa6c-8f90002f643b"/>
+    </producedTypes>
+    <name>ОзнакомленныеСтуденты</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ознакомленные студенты</value>
+    </synonym>
+    <attributes uuid="d1eb2dc2-c44e-5a77-a12e-8740c461816f">
+      <name>Студент</name>
+      <synonym>
+        <key>ru</key>
+        <value>Студент</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.Студенты</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="e08dc957-9970-59b8-8b3a-b07b7c55b264">
+      <name>БаллУчастия</name>
+      <synonym>
+        <key>ru</key>
+        <value>Балл участия</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>5</precision>
+          <scale>1</scale>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+</mdclass:Document>
