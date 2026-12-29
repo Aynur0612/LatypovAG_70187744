@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5abfbcd3-0441-5f05-8eeb-d33b7605c9a4">
+  <producedTypes>
+    <objectType typeId="dde4151f-441d-5542-a315-7d221073558e" valueTypeId="7f27daaf-0bae-5407-88e5-d78b118d87ce"/>
+    <refType typeId="801ba05d-07f7-5563-8848-5036095b590b" valueTypeId="d9fd5323-c622-54c7-9816-59a584264bff"/>
+    <selectionType typeId="9ebfe102-d7ef-5778-94e0-c48c3e5ede5b" valueTypeId="4d155aaa-8e49-55ea-a4db-8bde104c2976"/>
+    <listType typeId="ea11624b-60d3-565c-a83b-40557d69d050" valueTypeId="aed8ae65-958f-55aa-b97b-17bc5290b1a2"/>
+    <managerType typeId="0e281505-3117-56ff-8db3-68bccb979be3" valueTypeId="dd5dfb09-969d-502b-bf82-71774a94a45b"/>
+  </producedTypes>
+  <name>ВедомостьАкадемическихЗадолженностей</name>
+  <synonym>
+    <key>ru</key>
+    <value>Ведомость академических задолженностей по курсам</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.ВедомостьАкадемическихЗадолженностей.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <registerRecords>InformationRegister.СводныеПоказателиУспеваемостиИЗадолженностей</registerRecords>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <attributes uuid="f9da550c-b774-5105-a8a5-13c4f357398c">
+    <name>УчебнаяГруппа</name>
+    <synonym>
+      <key>ru</key>
+      <value>Учебная группа</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.УчебныеГруппы</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="9d3fb65c-888d-5505-9a4c-95b693329d5a">
+    <name>УчебныйПериод</name>
+    <synonym>
+      <key>ru</key>
+      <value>Учебный период</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.УчебныеПериоды</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="958e672b-f5cc-57c5-ade8-f8440e8030c2">
+    <name>Куратор</name>
+    <synonym>
+      <key>ru</key>
+      <value>Куратор группы</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.СотрудникиКолледжа</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <tabularSections uuid="09506b9f-a8da-5d16-bb69-e3bc3865ca73">
+    <producedTypes>
+      <objectType typeId="985910db-f4e2-54d1-8a8f-253b5a995579" valueTypeId="ed04edcd-20c8-5a71-b280-db83adcefe09"/>
+      <rowType typeId="96e514ae-47c8-5f8c-9b76-3aa9a1054655" valueTypeId="0105e6f7-5981-5b70-9cc8-57972cb40437"/>
+    </producedTypes>
+    <name>НеаттестованныеДисциплины</name>
+    <synonym>
+      <key>ru</key>
+      <value>Неаттестованные дисциплины</value>
+    </synonym>
+    <attributes uuid="17672d1d-123f-5a67-98c0-70945f1e394f">
+      <name>Студент</name>
+      <synonym>
+        <key>ru</key>
+        <value>Студент</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.Студенты</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="a3d76aab-382c-5a5d-a053-05a5f45af07c">
+      <name>Курс</name>
+      <synonym>
+        <key>ru</key>
+        <value>Курс возникновения задолженности</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>2</precision>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="2cb8f4b6-69a2-5729-8dc9-1f323b8942f4">
+      <name>УчебнаяДисциплина</name>
+      <synonym>
+        <key>ru</key>
+        <value>Неаттестованная дисциплина</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.УчебныеДисциплины</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+</mdclass:Document>

@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="18e4c3c0-e4b5-52c9-81cc-186dcd7a9d4c">
+  <producedTypes>
+    <objectType typeId="2e921567-afc8-570d-8adb-b8cfcf0fdc0f" valueTypeId="3810e4e0-41b0-5fd2-81dd-58c7b5d743f6"/>
+    <refType typeId="fb2d8627-2d22-5c3a-88a4-b3dd16a50717" valueTypeId="4489e7a8-b985-54c3-8206-5ba7dcbffb65"/>
+    <selectionType typeId="54e2eb43-c3d2-5d00-8994-4f52b025331a" valueTypeId="3d4d3b24-5bd0-5f7a-8ee9-018c22eba9ad"/>
+    <listType typeId="6dcff39e-e4d7-530e-a168-19caf4dedb90" valueTypeId="9642cd04-7d2c-5d38-b91e-609b497dbed7"/>
+    <managerType typeId="0edf8191-2482-5bf1-ad5f-dec6040c58bc" valueTypeId="d43241d8-1a8a-5ed2-a9c6-137d200492b2"/>
+  </producedTypes>
+  <name>АттестационнаяВедомостьГруппы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Аттестационная ведомость учебной группы</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.АттестационнаяВедомостьГруппы.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <registerRecords>InformationRegister.СводныеПоказателиУспеваемостиИЗадолженностей</registerRecords>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <attributes uuid="15ab45b2-1bd4-5029-9003-997432120e98">
+    <name>УчебнаяГруппа</name>
+    <synonym>
+      <key>ru</key>
+      <value>Учебная группа</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.УчебныеГруппы</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="c1c79ab2-d488-58e1-9f61-2113453c11eb">
+    <name>УчебныйПериод</name>
+    <synonym>
+      <key>ru</key>
+      <value>Учебный период</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.УчебныеПериоды</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="7d17a252-ef39-5bba-a88d-6b5e6040305c">
+    <name>Курс</name>
+    <synonym>
+      <key>ru</key>
+      <value>Курс обучения</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>2</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="7de5fa16-6a32-5d62-91fd-16271af31167">
+    <name>Преподаватель</name>
+    <synonym>
+      <key>ru</key>
+      <value>Преподаватель</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.СотрудникиКолледжа</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <tabularSections uuid="96c3c087-c096-547a-9142-383c58d3e68b">
+    <producedTypes>
+      <objectType typeId="db138be7-97d0-5edf-aa88-528a1dfa0fec" valueTypeId="fc0589e6-0964-53bf-b435-28b90d00f3f0"/>
+      <rowType typeId="d86b1f6f-3a6f-5f63-a3f1-f78e969f75b8" valueTypeId="ca9901bd-0df0-5a51-a942-65de77098723"/>
+    </producedTypes>
+    <name>ОценкиСтудентов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Оценки студентов</value>
+    </synonym>
+    <attributes uuid="18ff3334-9518-5d85-8c57-5256dcce9914">
+      <name>Студент</name>
+      <synonym>
+        <key>ru</key>
+        <value>Студент</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.Студенты</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="e714bdbd-b061-5dd5-9bc7-809c7ad8f6e3">
+      <name>УчебнаяДисциплина</name>
+      <synonym>
+        <key>ru</key>
+        <value>Учебная дисциплина</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.УчебныеДисциплины</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="a50ebe76-e26c-5224-a0c6-4cebc90d6aa0">
+      <name>СреднийБалл</name>
+      <synonym>
+        <key>ru</key>
+        <value>Средний балл за полугодие</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>4</precision>
+          <scale>2</scale>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="5953acb1-7a76-5d1a-8b43-6c8ce84b38e0">
+      <name>Оценка</name>
+      <synonym>
+        <key>ru</key>
+        <value>Итоговая оценка</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>2</precision>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+</mdclass:Document>

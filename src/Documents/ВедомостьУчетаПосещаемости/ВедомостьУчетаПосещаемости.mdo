@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0e482b37-cb60-5634-8b16-1452af313eeb">
+  <producedTypes>
+    <objectType typeId="f9f1f78e-9704-548a-b6ee-3f5b22ea97ab" valueTypeId="ecf52d27-adc6-5c8e-a45b-e4ee312aede4"/>
+    <refType typeId="958d0ba9-93e8-5097-ba86-9cd4872a16a3" valueTypeId="a91967ab-f011-5d66-81e4-659281cab26f"/>
+    <selectionType typeId="03b0b6b3-6afe-54c6-a062-1fb6590d8f93" valueTypeId="f1d05b79-687b-5017-84a1-df22d71a202e"/>
+    <listType typeId="15e6fc9a-c54a-59f5-a6bf-a94b8b2b5ea3" valueTypeId="0ca26d76-4537-5970-a236-f948a0bbe153"/>
+    <managerType typeId="e7dffe58-2691-51ff-82ab-acd730a14cda" valueTypeId="8cc0996a-fa68-5849-8787-ed26a8ba413e"/>
+  </producedTypes>
+  <name>ВедомостьУчетаПосещаемости</name>
+  <synonym>
+    <key>ru</key>
+    <value>Ведомость учета посещаемости и пропусков</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.ВедомостьУчетаПосещаемости.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <registerRecords>AccumulationRegister.УчетПосещаемостиИПропусков</registerRecords>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <attributes uuid="c37b1a66-bff9-5bc4-9028-1be0ac72703b">
+    <name>УчебнаяГруппа</name>
+    <synonym>
+      <key>ru</key>
+      <value>Учебная группа</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.УчебныеГруппы</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="2fe16936-74d9-5bab-a4d4-b7825c98a390">
+    <name>УчебныйПериод</name>
+    <synonym>
+      <key>ru</key>
+      <value>Учебный период</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.УчебныеПериоды</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="cb3e4787-e029-5bf4-ac07-1e0fed5e939e">
+    <name>Куратор</name>
+    <synonym>
+      <key>ru</key>
+      <value>Куратор группы</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.СотрудникиКолледжа</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <tabularSections uuid="c9e28f5f-be8e-5400-b1d2-be6711ebbee9">
+    <producedTypes>
+      <objectType typeId="7a49e277-ac66-51eb-9935-718d9c5e3158" valueTypeId="f1c06d2f-757a-5f7a-82cb-90abb7b7cf8e"/>
+      <rowType typeId="1396163e-e25f-51a5-8cb7-9c1794d81292" valueTypeId="261c1f9e-68b0-5e65-a74e-691365fe1ac2"/>
+    </producedTypes>
+    <name>ЗаписиПосещаемости</name>
+    <synonym>
+      <key>ru</key>
+      <value>Записи посещаемости</value>
+    </synonym>
+    <attributes uuid="5710dffe-c53e-5b6f-b8be-dc6b83c0872f">
+      <name>Студент</name>
+      <synonym>
+        <key>ru</key>
+        <value>Студент</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.Студенты</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="7b9e6879-1c82-53d9-9ac8-b24f080f7b43">
+      <name>ПричинаПропуска</name>
+      <synonym>
+        <key>ru</key>
+        <value>Причина пропуска</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.ПричиныПропусковЗанятий</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="06c59b5e-35f6-5bdd-8202-eec331cc91fd">
+      <name>УважительнаяПричина</name>
+      <synonym>
+        <key>ru</key>
+        <value>Уважительная причина</value>
+      </synonym>
+      <type>
+        <types>Boolean</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="16919750-0ac1-5d29-a478-06d5db7dbbb8">
+      <name>ЧасыПропусков</name>
+      <synonym>
+        <key>ru</key>
+        <value>Часы пропусков</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>6</precision>
+          <scale>1</scale>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="b7708249-d404-5435-92b3-846e0b2fb57c">
+      <name>КоличествоОпозданий</name>
+      <synonym>
+        <key>ru</key>
+        <value>Количество опозданий</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>4</precision>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+</mdclass:Document>

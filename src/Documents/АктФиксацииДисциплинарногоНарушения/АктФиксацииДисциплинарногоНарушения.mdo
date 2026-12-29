@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="dc9eb187-8a35-5fc8-85bd-64a33eeb8654">
+  <producedTypes>
+    <objectType typeId="ca38ebd9-635f-5276-9c46-18cc054bf5ff" valueTypeId="87bce3f0-a33d-55c0-bd93-361964b7edb2"/>
+    <refType typeId="d8ec00bf-9c76-58f7-9f4b-5c7a8e978d0b" valueTypeId="739da789-bb6a-55f4-8653-0006b26eed98"/>
+    <selectionType typeId="c36250c8-69df-5188-b086-f04c71fcbfbe" valueTypeId="a69c6201-094c-5096-ab4f-20393fc7a724"/>
+    <listType typeId="0a255ceb-6c80-5ba7-83a2-2ad288dbd0a1" valueTypeId="12adf5f6-a989-5f5d-a1c7-0838465f5d94"/>
+    <managerType typeId="99369935-c93d-5c78-9001-b93c2996e5b1" valueTypeId="85b5d26c-371f-5067-9546-e7de01672b21"/>
+  </producedTypes>
+  <name>АктФиксацииДисциплинарногоНарушения</name>
+  <synonym>
+    <key>ru</key>
+    <value>Акт фиксации дисциплинарного нарушения</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.АктФиксацииДисциплинарногоНарушения.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <registerRecords>AccumulationRegister.УчетДисциплинарныхЗамечанийИМер</registerRecords>
+  <registerRecords>AccumulationRegister.УчетПосещаемостиИПропусков</registerRecords>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <attributes uuid="e719d43e-82b3-5975-bc3e-6b7fec4e09f1">
+    <name>Студент</name>
+    <synonym>
+      <key>ru</key>
+      <value>Студент</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Студенты</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="4d05a64e-be45-5970-9117-d390841bd2d1">
+    <name>УчебнаяГруппа</name>
+    <synonym>
+      <key>ru</key>
+      <value>Учебная группа</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.УчебныеГруппы</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="c5acca0c-9bc5-5b18-b78a-c58a304a009f">
+    <name>ВидЗамечания</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вид замечания / взыскания</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ВидыДисциплинарныхВзысканийИПоощрений</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="8827fdd1-6b1d-52df-a400-d73259fb0478">
+    <name>УчебныйПериод</name>
+    <synonym>
+      <key>ru</key>
+      <value>Учебный период</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.УчебныеПериоды</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="fd88f00a-ecd8-5047-a400-887b16755641">
+    <name>ШтрафныеБаллы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Штрафные баллы</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>6</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="39728b57-54b3-5a32-87e3-82695b58b96e">
+    <name>ОписаниеНарушения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Описание обстоятельств нарушения</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="7baea07d-6f99-5963-ba07-631b8c64cee2">
+    <name>Куратор</name>
+    <synonym>
+      <key>ru</key>
+      <value>Куратор группы</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.СотрудникиКолледжа</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Document>
