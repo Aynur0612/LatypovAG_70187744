@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="55ffb591-85e2-5142-bff0-8784f3cf91c6">
+  <name>СтаршийПедагогОтделения</name>
+  <synonym>
+    <key>ru</key>
+    <value>Старший педагог отделения</value>
+  </synonym>
+</mdclass:Role>

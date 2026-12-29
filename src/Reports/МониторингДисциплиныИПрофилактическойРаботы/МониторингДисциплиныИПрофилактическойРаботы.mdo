@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0fed017c-1a5b-535f-9029-1fff163685b8">
+  <producedTypes>
+    <objectType typeId="c6c3849d-dd3d-55b9-88a6-29df42fb3704" valueTypeId="c4e841ec-8830-5f16-928a-e2e98aa6f7de"/>
+    <managerType typeId="b2e0398a-1d49-5b67-a598-6ac34cc72d57" valueTypeId="8f534378-c447-5744-9d49-842d0bdd5321"/>
+  </producedTypes>
+  <name>МониторингДисциплиныИПрофилактическойРаботы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Мониторинг дисциплины и профилактической работы</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <commands uuid="e95beb92-3fed-54f1-9b2c-1636eb8cd55e">
+    <name>ПечатьОтчета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Печать: Мониторинг дисциплины и профилактической работы</value>
+    </synonym>
+    <group>NavigationPanelImportant</group>
+    <representation>Auto</representation>
+  </commands>
+</mdclass:Report>

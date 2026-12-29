@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="9d057b7d-5378-5c43-aa66-8e0f79d2fc73">
+  <producedTypes>
+    <objectType typeId="9d729fb4-11b5-5789-aba0-f6d25be825b5" valueTypeId="5b72ab8c-f557-515a-8a22-8df0770abdfd"/>
+    <managerType typeId="3c9f8c10-9f38-59cc-94e8-5a0730dd1d7e" valueTypeId="9018d26c-574f-5752-a186-60554984a284"/>
+  </producedTypes>
+  <name>АнализУспеваемостиИАкадемическихЗадолженностей</name>
+  <synonym>
+    <key>ru</key>
+    <value>Анализ успеваемости и академических задолженностей</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <commands uuid="fc535c93-3dc9-51cc-b913-7d5b70e117b1">
+    <name>ПечатьОтчета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Печать: Анализ успеваемости и академических задолженностей</value>
+    </synonym>
+    <group>NavigationPanelImportant</group>
+    <representation>Auto</representation>
+  </commands>
+</mdclass:Report>

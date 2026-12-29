@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="9a49b5a8-a23c-5323-8716-594a44e713f7">
+  <name>КураторУчебнойГруппы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Куратор учебной группы</value>
+  </synonym>
+</mdclass:Role>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6d69b515-c2a6-5daf-bd83-51365425bbb6">
+  <producedTypes>
+    <objectType typeId="fa84faa8-d7ea-5515-8a6b-bf318256368a" valueTypeId="755b2969-4ff2-5352-a6a9-4d20085df55d"/>
+    <managerType typeId="36f03d0c-6dc8-5ed8-80a8-5e15f4b569a6" valueTypeId="e55d14b7-03e6-5797-9c46-938a9d56bd71"/>
+  </producedTypes>
+  <name>СводнаяВедомостьПосещаемостиИПропусков</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сводная ведомость посещаемости и пропусков</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <commands uuid="6dcf51c3-e11f-5b1a-a0bf-51bb94fdeedd">
+    <name>ПечатьОтчета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Печать: Сводная ведомость посещаемости и пропусков</value>
+    </synonym>
+    <group>NavigationPanelImportant</group>
+    <representation>Auto</representation>
+  </commands>
+</mdclass:Report>

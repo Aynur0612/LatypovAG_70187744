@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c7dd7fa7-d222-538a-a37e-772f90f5398f">
+  <producedTypes>
+    <objectType typeId="a5e04f7a-87e4-5ffb-8428-6ec5b6d992a6" valueTypeId="ad07431b-2716-52f9-b55c-0d14bf7e5dd1"/>
+    <managerType typeId="0725e3d2-feb4-5d70-a51e-725e79e77487" valueTypeId="16910777-712d-533b-8407-80b83b56f72e"/>
+  </producedTypes>
+  <name>РейтингВоспитательнойИОбщественнойАктивности</name>
+  <synonym>
+    <key>ru</key>
+    <value>Рейтинг воспитательной и общественной активности</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <commands uuid="32f96045-9568-5f6b-aee4-7c36468e196f">
+    <name>ПечатьОтчета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Печать: Рейтинг воспитательной и общественной активности</value>
+    </synonym>
+    <group>NavigationPanelImportant</group>
+    <representation>Auto</representation>
+  </commands>
+</mdclass:Report>

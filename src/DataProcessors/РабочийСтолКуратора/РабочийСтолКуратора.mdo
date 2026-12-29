@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5aefb136-e71e-556f-a80b-be2ba1828d65">
+  <producedTypes>
+    <objectType typeId="13662e39-892e-563d-8c1b-ca79ce8a0576" valueTypeId="aa5783f5-4e86-598f-bee8-4b493b24ce57"/>
+    <managerType typeId="97da11f3-2719-5415-8475-0ee5e70c50ba" valueTypeId="f58dc868-21c1-5e82-aecc-20312eb075c2"/>
+  </producedTypes>
+  <name>РабочийСтолКуратора</name>
+  <synonym>
+    <key>ru</key>
+    <value>Рабочий стол куратора</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <attributes uuid="03bd0042-63ce-55d3-b61f-6ebdb98b60b5">
+    <name>Организация</name>
+    <synonym>
+      <key>ru</key>
+      <value>Организация</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>200</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="36aac2a9-f2a4-5e1e-b1c4-4ba86a9097e2">
+    <name>СтруктурноеПодразделение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отделение</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.СтруктурныеПодразделения</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="9b83c674-a640-5dec-af0f-0a92efccb7eb">
+    <name>УчебнаяГруппа</name>
+    <synonym>
+      <key>ru</key>
+      <value>Учебная группа</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.УчебныеГруппы</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="0fc7e836-f252-5a46-91de-1f6500f6b88f">
+    <name>УчебныйПериод</name>
+    <synonym>
+      <key>ru</key>
+      <value>Учебный период</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.УчебныеПериоды</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="5ef0a16b-c8b7-50b7-8efa-aee0022cdd9b">
+    <name>Куратор</name>
+    <synonym>
+      <key>ru</key>
+      <value>Куратор</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.СотрудникиКолледжа</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="0876d04d-502a-54af-a9a6-c17c8a94d003">
+    <name>ВыбранныйСтудент</name>
+    <synonym>
+      <key>ru</key>
+      <value>Студент для формирования характеристики</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Студенты</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <commands uuid="a79f093d-18f9-515a-ad74-d8fc2d356300">
+    <name>МастерСозданияХарактеристики</name>
+    <synonym>
+      <key>ru</key>
+      <value>Мастер создания и печати характеристики СПК</value>
+    </synonym>
+    <group>NavigationPanelImportant</group>
+    <representation>Auto</representation>
+  </commands>
+  <commands uuid="a3bd5d9a-3b2a-572f-9001-691084aeabe8">
+    <name>ПечатьСпискаПосещаемости</name>
+    <synonym>
+      <key>ru</key>
+      <value>Печать списка посещаемости</value>
+    </synonym>
+    <group>NavigationPanelImportant</group>
+    <representation>Auto</representation>
+  </commands>
+  <commands uuid="3acb3cb2-7681-50ce-8f40-fb71cb8db0eb">
+    <name>ПечатьТабеляУспеваемости</name>
+    <synonym>
+      <key>ru</key>
+      <value>Печать табелей успеваемости и задолженностей</value>
+    </synonym>
+    <group>NavigationPanelImportant</group>
+    <representation>Auto</representation>
+  </commands>
+</mdclass:DataProcessor>

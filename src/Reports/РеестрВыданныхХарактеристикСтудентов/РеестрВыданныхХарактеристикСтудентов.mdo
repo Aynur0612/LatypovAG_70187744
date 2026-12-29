@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f921f385-dedf-5234-941e-0e7b2552ddbc">
+  <producedTypes>
+    <objectType typeId="e1a0577f-0802-5842-b455-541a6a7c6244" valueTypeId="1d88d1c7-474c-5c2d-a05f-5db065a76eaf"/>
+    <managerType typeId="8ee2a54c-f7b5-5cd1-8b03-b20238161723" valueTypeId="876308eb-d711-5c19-8c4d-4ad7ffd0abed"/>
+  </producedTypes>
+  <name>РеестрВыданныхХарактеристикСтудентов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Реестр выданных характеристик студентов</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <commands uuid="34b1476e-a94e-5822-9c24-74b192f7afde">
+    <name>ПечатьОтчета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Печать: Реестр выданных характеристик студентов</value>
+    </synonym>
+    <group>NavigationPanelImportant</group>
+    <representation>Auto</representation>
+  </commands>
+</mdclass:Report>

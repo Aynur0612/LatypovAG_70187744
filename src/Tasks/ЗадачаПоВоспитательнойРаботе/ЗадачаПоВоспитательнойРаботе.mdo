@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Task xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="44ed7b5d-d551-5ac8-919e-a414710168bb">
+  <producedTypes>
+    <objectType typeId="57984efb-28db-5d00-ae05-320e464be6c0" valueTypeId="c0956b11-eceb-5011-aae7-fc86310e9e81"/>
+    <refType typeId="38c42aa1-0bc7-5c2a-a967-ff9746b152d5" valueTypeId="78d96550-287f-5b45-bcb9-0f3ce5a6ade1"/>
+    <selectionType typeId="0ab598e7-70e1-586e-8c74-ad202b98d1fd" valueTypeId="33412394-d443-5663-9779-d886e88aa551"/>
+    <listType typeId="33bdf833-b086-5c87-9bf8-76d9a8ffaae8" valueTypeId="e7ca0f81-b6b7-55ef-92a6-212018a265d9"/>
+    <managerType typeId="568a8624-5e5f-5377-a336-69af7bfe2036" valueTypeId="2cfb9e5c-6c29-51ce-8929-c219fa537ac8"/>
+  </producedTypes>
+  <name>ЗадачаПоВоспитательнойРаботе</name>
+  <synonym>
+    <key>ru</key>
+    <value>Задача по воспитательной работе</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Task.ЗадачаПоВоспитательнойРаботе.StandardAttribute.Description</inputByString>
+  <inputByString>Task.ЗадачаПоВоспитательнойРаботе.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>DontUse</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <taskNumberAutoPrefix>DontUse</taskNumberAutoPrefix>
+  <descriptionLength>150</descriptionLength>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <attributes uuid="705dd8b7-b7e1-5458-a44a-a88463a9014e">
+    <name>Студент</name>
+    <synonym>
+      <key>ru</key>
+      <value>Студент</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Студенты</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="ca436fb0-91d5-5c2a-a84f-ea4b4b81caac">
+    <name>СтруктурноеПодразделение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Структурное подразделение</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.СтруктурныеПодразделения</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="a2a9395f-32ec-5a30-ab62-9bc26e2205a6">
+    <name>Исполнитель</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ответственный исполнитель</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.СотрудникиКолледжа</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Task>

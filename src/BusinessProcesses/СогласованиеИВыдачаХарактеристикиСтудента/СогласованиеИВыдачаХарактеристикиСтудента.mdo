@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:BusinessProcess xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="94ccdca1-cbcc-54e6-b384-aca419e0010a">
+  <producedTypes>
+    <objectType typeId="840c02d0-2cd5-51a0-a9d5-7f9005ad7a43" valueTypeId="0a8c0520-dfd8-54d7-8809-9c48e6986cb2"/>
+    <refType typeId="386dca26-37eb-562f-b079-7d156b3145a3" valueTypeId="98072cb0-fbcb-5a5c-94a6-06f74b3da1e9"/>
+    <selectionType typeId="73042adb-a1dc-53ab-ab5f-ec0a4be4dabf" valueTypeId="79dc2943-2499-5e08-883d-682c26dc0156"/>
+    <listType typeId="d82779d5-4b1f-5272-8c3d-b4221da81397" valueTypeId="529774bc-d47d-565a-8e0d-2ad91546f4ac"/>
+    <managerType typeId="46926fcf-0458-59f5-841d-489822d5f4fe" valueTypeId="d2b03858-9029-5d44-a530-cbc9c0eb48de"/>
+    <routePointRef typeId="10762354-c30f-57a9-8419-e2c7f7f2ee27" valueTypeId="be4ae2b1-0141-5d4d-868f-85b9f15a30d0"/>
+  </producedTypes>
+  <name>СогласованиеИВыдачаХарактеристикиСтудента</name>
+  <synonym>
+    <key>ru</key>
+    <value>Согласование и выдача характеристики студента</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>BusinessProcess.СогласованиеИВыдачаХарактеристикиСтудента.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>DontUse</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <editType>InDialog</editType>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <task>Task.ЗадачаПоВоспитательнойРаботе</task>
+  <createTaskInPrivilegedMode>true</createTaskInPrivilegedMode>
+  <attributes uuid="785a3a7f-c0c1-51b9-be46-82873ca6b34e">
+    <name>Студент</name>
+    <synonym>
+      <key>ru</key>
+      <value>Студент</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Студенты</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="c78c516c-fe6a-5c19-84bd-bdc1a8bcd9f5">
+    <name>УчебнаяГруппа</name>
+    <synonym>
+      <key>ru</key>
+      <value>Учебная группа</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.УчебныеГруппы</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="fda1f46e-c3e2-5272-834f-6ee62f7668cb">
+    <name>ДокументХарактеристика</name>
+    <synonym>
+      <key>ru</key>
+      <value>Документ характеристика</value>
+    </synonym>
+    <type>
+      <types>DocumentRef.ХарактеристикаСтудента</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="834dcdd7-8c97-5dac-ac6d-e70d50bacf66">
+    <name>Куратор</name>
+    <synonym>
+      <key>ru</key>
+      <value>Куратор-инициатор</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.СотрудникиКолледжа</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="eb3798f5-e5d7-508f-ba82-3f01f3812896">
+    <name>СогласующийРуководитель</name>
+    <synonym>
+      <key>ru</key>
+      <value>Согласующий старший педагог</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.СотрудникиКолледжа</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="dc16f94e-ccc8-5d89-9e97-8cef595b866c">
+    <name>РезультатСогласования</name>
+    <synonym>
+      <key>ru</key>
+      <value>Результат согласования</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>200</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:BusinessProcess>
