@@ -10,6 +10,7 @@
     <value>Рабочий стол куратора</value>
   </synonym>
   <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.РабочийСтолКуратора.Form.ФормаРабочегоСтола</defaultForm>
   <attributes uuid="03bd0042-63ce-55d3-b61f-6ebdb98b60b5">
     <name>Организация</name>
     <synonym>
@@ -85,6 +86,14 @@
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
   </attributes>
+  <forms uuid="c4f460b3-e95c-5105-826b-369b55e1deba">
+    <name>ФормаРабочегоСтола</name>
+    <synonym>
+      <key>ru</key>
+      <value>Рабочий стол куратора АУ «СПК»</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+  </forms>
   <commands uuid="a79f093d-18f9-515a-ad74-d8fc2d356300">
     <name>МастерСозданияХарактеристики</name>
     <synonym>
