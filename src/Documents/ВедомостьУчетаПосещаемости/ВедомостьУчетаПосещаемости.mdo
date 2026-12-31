@@ -23,6 +23,7 @@
   <numberAllowedLength>Variable</numberAllowedLength>
   <checkUnique>true</checkUnique>
   <autonumbering>true</autonumbering>
+  <defaultObjectForm>Document.ВедомостьУчетаПосещаемости.Form.ФормаДокумента</defaultObjectForm>
   <registerRecords>AccumulationRegister.УчетПосещаемостиИПропусков</registerRecords>
   <postInPrivilegedMode>true</postInPrivilegedMode>
   <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
@@ -71,6 +72,14 @@
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>
+  <forms uuid="e89a9dde-90ef-5252-96ad-f06bbee632e3">
+    <name>ФормаДокумента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ведомость учета посещаемости (форма документа)</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+  </forms>
   <tabularSections uuid="c9e28f5f-be8e-5400-b1d2-be6711ebbee9">
     <producedTypes>
       <objectType typeId="7a49e277-ac66-51eb-9935-718d9c5e3158" valueTypeId="f1c06d2f-757a-5f7a-82cb-90abb7b7cf8e"/>
