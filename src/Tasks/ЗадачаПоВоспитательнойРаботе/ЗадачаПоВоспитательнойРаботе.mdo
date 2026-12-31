@@ -26,8 +26,11 @@
   <autonumbering>true</autonumbering>
   <taskNumberAutoPrefix>DontUse</taskNumberAutoPrefix>
   <descriptionLength>150</descriptionLength>
+  <mainAddressingAttribute>Task.ЗадачаПоВоспитательнойРаботе.AddressingAttribute.Исполнитель</mainAddressingAttribute>
   <defaultPresentation>AsDescription</defaultPresentation>
   <editType>InDialog</editType>
+  <defaultObjectForm>Task.ЗадачаПоВоспитательнойРаботе.Form.ФормаЗадачи</defaultObjectForm>
+  <defaultListForm>Task.ЗадачаПоВоспитательнойРаботе.Form.ФормаСписка</defaultListForm>
   <attributes uuid="705dd8b7-b7e1-5458-a44a-a88463a9014e">
     <name>Студент</name>
     <synonym>
@@ -58,7 +61,60 @@
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>
-  <attributes uuid="a2a9395f-32ec-5a30-ab62-9bc26e2205a6">
+  <attributes uuid="1fbf4460-2e87-5b00-9cf7-830bf1838219">
+    <name>РешениеСогласования</name>
+    <synonym>
+      <key>ru</key>
+      <value>Решение исполнителя</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>50</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="69b9f5c5-8cbe-5142-bffd-a9d6a25f70e1">
+    <name>КомментарийИсполнителя</name>
+    <synonym>
+      <key>ru</key>
+      <value>Комментарий исполнителя</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>500</length>
+      </stringQualifiers>
+    </type>
+    <multiLine>true</multiLine>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="ff8e8499-e997-573f-a274-746acf547594">
+    <name>ФормаЗадачи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Задача по воспитательной работе</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+  </forms>
+  <forms uuid="b2e810b9-0ab7-5e13-9612-5e34807327e6">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Задачи по воспитательной работе</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+  </forms>
+  <addressingAttributes uuid="a2a9395f-32ec-5a30-ab62-9bc26e2205a6">
     <name>Исполнитель</name>
     <synonym>
       <key>ru</key>
@@ -69,8 +125,27 @@
     </type>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
-    <fillValue xsi:type="core:UndefinedValue"/>
-    <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
-  </attributes>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <indexing>Index</indexing>
+    <fullTextSearch>Use</fullTextSearch>
+  </addressingAttributes>
+  <addressingAttributes uuid="fbfbb5ad-cc51-52ba-8319-d8b2bd17c564">
+    <name>РольИсполнителя</name>
+    <synonym>
+      <key>ru</key>
+      <value>Роль исполнителя</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>100</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </addressingAttributes>
 </mdclass:Task>
