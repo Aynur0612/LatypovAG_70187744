@@ -23,6 +23,8 @@
   <numberAllowedLength>Variable</numberAllowedLength>
   <checkUnique>true</checkUnique>
   <autonumbering>true</autonumbering>
+  <defaultObjectForm>Document.ХарактеристикаСтудента.Form.ФормаДокумента</defaultObjectForm>
+  <defaultListForm>Document.ХарактеристикаСтудента.Form.ФормаСписка</defaultListForm>
   <postInPrivilegedMode>true</postInPrivilegedMode>
   <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
   <attributes uuid="c69afe80-7d0d-5386-a1d2-bbf79a535bc0">
@@ -406,6 +408,22 @@
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>
+  <forms uuid="b85650ed-5179-5142-b4ad-602cd7a99660">
+    <name>ФормаДокумента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Характеристика на студента (форма документа)</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+  </forms>
+  <forms uuid="7a1db816-5257-581a-99f3-d8fef49512bf">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Характеристики студентов (список)</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+  </forms>
   <commands uuid="3cec02df-fdc8-5453-9b27-da686309571b">
     <name>ПечатьОфициальногоБланкаСПК</name>
     <synonym>
