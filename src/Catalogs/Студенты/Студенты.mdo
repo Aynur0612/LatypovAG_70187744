@@ -31,6 +31,8 @@
   <defaultPresentation>AsDescription</defaultPresentation>
   <editType>InDialog</editType>
   <choiceMode>BothWays</choiceMode>
+  <defaultObjectForm>Catalog.Студенты.Form.ФормаЭлемента</defaultObjectForm>
+  <defaultListForm>Catalog.Студенты.Form.ФормаСписка</defaultListForm>
   <attributes uuid="44cee413-c7ef-54b7-896c-1060360b203a">
     <name>ФамилияИмяОтчествоРодПадеж</name>
     <synonym>
@@ -179,4 +181,20 @@
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>
+  <forms uuid="05da1c2b-f769-5cbf-a0d8-131e2399412a">
+    <name>ФормаЭлемента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Карточка студента</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+  </forms>
+  <forms uuid="3fd093bb-0cd3-50ef-b61b-0404bd66da3b">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Список студентов</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+  </forms>
 </mdclass:Catalog>
