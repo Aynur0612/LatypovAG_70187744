@@ -22,4 +22,5 @@
   <content>InformationRegister.ПсихологоПедагогическийПрофильСтудентов</content>
   <content>Report.РейтингВоспитательнойИОбщественнойАктивности</content>
   <content>Report.МониторингДисциплиныИПрофилактическойРаботы</content>
+  <content>BusinessProcess.ПрофилактическоеСопровождениеСтудента</content>
 </mdclass:Subsystem>

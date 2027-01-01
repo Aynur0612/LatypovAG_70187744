@@ -96,5 +96,6 @@
   <accumulationRegisters>AccumulationRegister.РейтингВоспитательнойАктивности</accumulationRegisters>
   <accumulationRegisters>AccumulationRegister.УчетДисциплинарныхЗамечанийИМер</accumulationRegisters>
   <businessProcesses>BusinessProcess.СогласованиеИВыдачаХарактеристикиСтудента</businessProcesses>
+  <businessProcesses>BusinessProcess.ПрофилактическоеСопровождениеСтудента</businessProcesses>
   <tasks>Task.ЗадачаПоВоспитательнойРаботе</tasks>
 </mdclass:Configuration>

@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:BusinessProcess xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="9be7efdd-d9ba-5d2a-9dac-8c78e674089d">
+  <producedTypes>
+    <objectType typeId="182dd2ce-5ce0-5414-880c-49305c49fdff" valueTypeId="6d2b7a89-3cba-5216-bd6b-7f7c6b181a9d"/>
+    <refType typeId="5f36ce36-24ab-518e-9c32-ea0bde0294c5" valueTypeId="eb6ca427-7512-5ea4-a14e-aff70ab0c02b"/>
+    <selectionType typeId="c1c3457b-dd0f-5b81-a3ed-411be2aec088" valueTypeId="cea436fc-7059-542b-bd88-63fae9faa378"/>
+    <listType typeId="cb415eb8-17ba-5a80-9fc0-19ae1db1e731" valueTypeId="245842ef-aedb-5c4a-845b-d6b3f4fc0b51"/>
+    <managerType typeId="354c2800-0bf4-5eb7-99d7-c9c02b663130" valueTypeId="f79e9971-dc92-555f-a390-98edbe0b1406"/>
+    <routePointRef typeId="5fc2a751-56d7-55cf-9e39-2ef928c5a8cc" valueTypeId="7a76eecc-2799-54de-a150-ff54fc8b4bfd"/>
+  </producedTypes>
+  <name>ПрофилактическоеСопровождениеСтудента</name>
+  <synonym>
+    <key>ru</key>
+    <value>Профилактическое сопровождение студента</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>BusinessProcess.ПрофилактическоеСопровождениеСтудента.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>DontUse</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <editType>InDialog</editType>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <task>Task.ЗадачаПоВоспитательнойРаботе</task>
+  <createTaskInPrivilegedMode>true</createTaskInPrivilegedMode>
+  <attributes uuid="b8eb49ad-d4bb-51a0-90cb-b486a55e3558">
+    <name>Студент</name>
+    <synonym>
+      <key>ru</key>
+      <value>Студент</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Студенты</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="84de709f-d464-5571-b7c9-b9d36481d4f6">
+    <name>УчебнаяГруппа</name>
+    <synonym>
+      <key>ru</key>
+      <value>Учебная группа</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.УчебныеГруппы</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="b4fbf678-6c1a-5011-8aa8-8c520b9e6790">
+    <name>СтруктурноеПодразделение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Структурное подразделение</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.СтруктурныеПодразделения</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="2a5f1e5d-0196-507e-b37d-94313343731b">
+    <name>ОснованиеПрофилактики</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основание профилактики</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>300</length>
+      </stringQualifiers>
+    </type>
+    <multiLine>true</multiLine>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="fc941fbd-d5bf-5270-8c37-ff6de4c037b8">
+    <name>ПротоколПрофилактики</name>
+    <synonym>
+      <key>ru</key>
+      <value>Протокол профилактической работы</value>
+    </synonym>
+    <type>
+      <types>DocumentRef.ПротоколИндивидуальнойПрофилактическойРаботы</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="186af033-8b89-5821-b08e-b58df3373b8f">
+    <name>Куратор</name>
+    <synonym>
+      <key>ru</key>
+      <value>Куратор группы</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.СотрудникиКолледжа</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="e7b85065-bf38-5a91-9f31-870713d076e6">
+    <name>СтаршийПедагог</name>
+    <synonym>
+      <key>ru</key>
+      <value>Старший педагог отделения</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.СотрудникиКолледжа</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="13e27da3-7129-5518-b816-666c36b24677">
+    <name>СоциальныйПедагог</name>
+    <synonym>
+      <key>ru</key>
+      <value>Социальный педагог</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.СотрудникиКолледжа</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="a476dfca-54bb-536d-a04a-16f3cd56d4ca">
+    <name>НарушенияУстранены</name>
+    <synonym>
+      <key>ru</key>
+      <value>Нарушения устранены</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="48c985d6-b99a-5a89-996c-e5a9ebf9348d">
+    <name>ИтогПрофилактики</name>
+    <synonym>
+      <key>ru</key>
+      <value>Итог профилактического сопровождения</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>300</length>
+      </stringQualifiers>
+    </type>
+    <multiLine>true</multiLine>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:BusinessProcess>
