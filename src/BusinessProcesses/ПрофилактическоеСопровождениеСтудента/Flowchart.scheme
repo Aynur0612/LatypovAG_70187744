@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GraphicalSchema xmlns="http://v8.1c.ru/8.3/xcf/scheme" xmlns:sch="http://v8.1c.ru/8.2/data/graphscheme" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<BackColor>auto</BackColor>
+	<GridEnabled>true</GridEnabled>
+	<DrawGridMode>Lines</DrawGridMode>
+	<GridHorizontalStep>20</GridHorizontalStep>
+	<GridVerticalStep>20</GridVerticalStep>
+	<Items>
+		<Start id="1" uuid="989126d5-ae14-54d7-95e4-03b67ff5f8a0">
+			<Properties>
+				<Name>Старт</Name>
+				<Title><v8:item><v8:lang>ru</v8:lang><v8:content>Старт</v8:content></v8:item></Title>
+				<Location top="140" left="40" bottom="200" right="100"/>
+			</Properties>
+		</Start>
+		<Activity id="2" uuid="ed270137-2074-592e-ac2c-5023bb0deab0">
+			<Properties>
+				<Name>ИндивидуальнаяБеседаКуратора</Name>
+				<Title><v8:item><v8:lang>ru</v8:lang><v8:content>Индивидуальная беседа куратора</v8:content></v8:item></Title>
+				<Location top="120" left="140" bottom="220" right="320"/>
+				<TaskDescription>Провести индивидуальную профилактическую беседу со студентом</TaskDescription>
+				<AddressingAttributes>
+					<AddressingAttribute ref="Task.ЗадачаПоВоспитательнойРаботе.AddressingAttribute.РольИсполнителя">
+						<Value xsi:type="xs:string">КураторУчебнойГруппы</Value>
+					</AddressingAttribute>
+				</AddressingAttributes>
+			</Properties>
+			<Events>
+				<Event name="OnCreateTask">ИндивидуальнаяБеседаКуратораПриСозданииЗадач</Event>
+				<Event name="OnExecute">ИндивидуальнаяБеседаКуратораПриВыполнении</Event>
+			</Events>
+		</Activity>
+		<Condition id="3" uuid="d981cd83-de0a-5792-a26b-eca20cd273c3">
+			<Properties>
+				<Name>УсловиеУстраненияНарушений</Name>
+				<Title><v8:item><v8:lang>ru</v8:lang><v8:content>Нарушения устранены?</v8:content></v8:item></Title>
+				<Location top="120" left="380" bottom="220" right="500"/>
+				<TruePortIndex>1</TruePortIndex>
+				<FalsePortIndex>2</FalsePortIndex>
+			</Properties>
+			<Events>
+				<Event name="ConditionCheck">УсловиеУстраненияНарушенийПроверкаУсловия</Event>
+			</Events>
+		</Condition>
+		<Activity id="4" uuid="42988459-faf5-5d2a-a8ac-a38ef101c4ca">
+			<Properties>
+				<Name>РассмотрениеНаСоветеПрофилактики</Name>
+				<Title><v8:item><v8:lang>ru</v8:lang><v8:content>Совет профилактики СП-2</v8:content></v8:item></Title>
+				<Location top="300" left="350" bottom="400" right="530"/>
+				<TaskDescription>Рассмотреть обучающегося на Совете профилактики и утвердить график ликвидации долгов</TaskDescription>
+				<AddressingAttributes>
+					<AddressingAttribute ref="Task.ЗадачаПоВоспитательнойРаботе.AddressingAttribute.РольИсполнителя">
+						<Value xsi:type="xs:string">СтаршийПедагогОтделения</Value>
+					</AddressingAttribute>
+				</AddressingAttributes>
+			</Properties>
+			<Events>
+				<Event name="OnCreateTask">РассмотрениеНаСоветеПрофилактикиПриСозданииЗадач</Event>
+				<Event name="OnExecute">РассмотрениеНаСоветеПрофилактикиПриВыполнении</Event>
+			</Events>
+		</Activity>
+		<Activity id="5" uuid="92bd5baf-d7d7-529a-accd-30888346b072">
+			<Properties>
+				<Name>КонтрольныйМониторинг</Name>
+				<Title><v8:item><v8:lang>ru</v8:lang><v8:content>Контрольный мониторинг</v8:content></v8:item></Title>
+				<Location top="300" left="590" bottom="400" right="770"/>
+				<TaskDescription>Проверить динамику посещаемости и погашения задолженностей</TaskDescription>
+				<AddressingAttributes>
+					<AddressingAttribute ref="Task.ЗадачаПоВоспитательнойРаботе.AddressingAttribute.РольИсполнителя">
+						<Value xsi:type="xs:string">КураторУчебнойГруппы</Value>
+					</AddressingAttribute>
+				</AddressingAttributes>
+			</Properties>
+			<Events>
+				<Event name="OnCreateTask">КонтрольныйМониторингПриСозданииЗадач</Event>
+				<Event name="OnExecute">КонтрольныйМониторингПриВыполнении</Event>
+			</Events>
+		</Activity>
+		<Activity id="6" uuid="d9c7e5ab-e927-52c5-94af-654decf3a39e">
+			<Properties>
+				<Name>СнятиеСПрофилактическогоКонтроля</Name>
+				<Title><v8:item><v8:lang>ru</v8:lang><v8:content>Снятие с контроля СП-2</v8:content></v8:item></Title>
+				<Location top="120" left="590" bottom="220" right="770"/>
+				<TaskDescription>Оформить снятие студента с профилактического учета отделения СП-2</TaskDescription>
+				<AddressingAttributes>
+					<AddressingAttribute ref="Task.ЗадачаПоВоспитательнойРаботе.AddressingAttribute.РольИсполнителя">
+						<Value xsi:type="xs:string">СтаршийПедагогОтделения</Value>
+					</AddressingAttribute>
+				</AddressingAttributes>
+			</Properties>
+			<Events>
+				<Event name="OnCreateTask">СнятиеСПрофилактическогоКонтроляПриСозданииЗадач</Event>
+				<Event name="OnExecute">СнятиеСПрофилактическогоКонтроляПриВыполнении</Event>
+			</Events>
+		</Activity>
+		<Completion id="7" uuid="91997442-f39f-547e-b9fa-480d1a5e96a8">
+			<Properties>
+				<Name>Завершение</Name>
+				<Title><v8:item><v8:lang>ru</v8:lang><v8:content>Завершение</v8:content></v8:item></Title>
+				<Location top="140" left="840" bottom="200" right="900"/>
+			</Properties>
+		</Completion>
+		<ConnectionLine id="11"><Properties><Name>ЛинияСтартБеседа</Name><Connect><From><Item>Старт</Item><PortIndex>1</PortIndex></From><To><Item>ИндивидуальнаяБеседаКуратора</Item><PortIndex>3</PortIndex></To></Connect><EndArrow>Filled</EndArrow></Properties></ConnectionLine>
+		<ConnectionLine id="12"><Properties><Name>ЛинияБеседаУсловие</Name><Connect><From><Item>ИндивидуальнаяБеседаКуратора</Item><PortIndex>1</PortIndex></From><To><Item>УсловиеУстраненияНарушений</Item><PortIndex>3</PortIndex></To></Connect><EndArrow>Filled</EndArrow></Properties></ConnectionLine>
+		<ConnectionLine id="13"><Properties><Name>ЛинияДаСнятие</Name><Title><v8:item><v8:lang>ru</v8:lang><v8:content>Да</v8:content></v8:item></Title><Connect><From><Item>УсловиеУстраненияНарушений</Item><PortIndex>1</PortIndex></From><To><Item>СнятиеСПрофилактическогоКонтроля</Item><PortIndex>3</PortIndex></To></Connect><EndArrow>Filled</EndArrow></Properties></ConnectionLine>
+		<ConnectionLine id="14"><Properties><Name>ЛинияНетСовет</Name><Title><v8:item><v8:lang>ru</v8:lang><v8:content>Нет</v8:content></v8:item></Title><Connect><From><Item>УсловиеУстраненияНарушений</Item><PortIndex>2</PortIndex></From><To><Item>РассмотрениеНаСоветеПрофилактики</Item><PortIndex>0</PortIndex></To></Connect><EndArrow>Filled</EndArrow></Properties></ConnectionLine>
+		<ConnectionLine id="15"><Properties><Name>ЛинияСоветМониторинг</Name><Connect><From><Item>РассмотрениеНаСоветеПрофилактики</Item><PortIndex>1</PortIndex></From><To><Item>КонтрольныйМониторинг</Item><PortIndex>3</PortIndex></To></Connect><EndArrow>Filled</EndArrow></Properties></ConnectionLine>
+		<ConnectionLine id="16"><Properties><Name>ЛинияМониторингСнятие</Name><Connect><From><Item>КонтрольныйМониторинг</Item><PortIndex>0</PortIndex></From><To><Item>СнятиеСПрофилактическогоКонтроля</Item><PortIndex>2</PortIndex></To></Connect><EndArrow>Filled</EndArrow></Properties></ConnectionLine>
+		<ConnectionLine id="17"><Properties><Name>ЛинияСнятиеЗавершение</Name><Connect><From><Item>СнятиеСПрофилактическогоКонтроля</Item><PortIndex>1</PortIndex></From><To><Item>Завершение</Item><PortIndex>3</PortIndex></To></Connect><EndArrow>Filled</EndArrow></Properties></ConnectionLine>
+	</Items>
+</GraphicalSchema>
