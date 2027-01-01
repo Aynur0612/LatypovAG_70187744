@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GraphicalSchema xmlns="http://v8.1c.ru/8.3/xcf/scheme" xmlns:sch="http://v8.1c.ru/8.2/data/graphscheme" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<BackColor>auto</BackColor>
+	<GridEnabled>true</GridEnabled>
+	<DrawGridMode>Lines</DrawGridMode>
+	<GridHorizontalStep>20</GridHorizontalStep>
+	<GridVerticalStep>20</GridVerticalStep>
+	<Items>
+		<Start id="1" uuid="1f7bc2fe-0458-5529-95e3-66979085265c">
+			<Properties>
+				<Name>Старт</Name>
+				<Title><v8:item><v8:lang>ru</v8:lang><v8:content>Старт</v8:content></v8:item></Title>
+				<Location top="140" left="40" bottom="200" right="100"/>
+			</Properties>
+		</Start>
+		<Activity id="2" uuid="29c3d919-d62b-5c3d-b4ce-a9bff88518fc">
+			<Properties>
+				<Name>ПодготовкаХарактеристикиКуратором</Name>
+				<Title><v8:item><v8:lang>ru</v8:lang><v8:content>Подготовка характеристики куратором</v8:content></v8:item></Title>
+				<Location top="120" left="140" bottom="220" right="320"/>
+				<TaskDescription>Подготовить и автозаполнить характеристику студента</TaskDescription>
+				<AddressingAttributes>
+					<AddressingAttribute ref="Task.ЗадачаПоВоспитательнойРаботе.AddressingAttribute.РольИсполнителя">
+						<Value xsi:type="xs:string">КураторУчебнойГруппы</Value>
+					</AddressingAttribute>
+				</AddressingAttributes>
+			</Properties>
+			<Events>
+				<Event name="OnCreateTask">ПодготовкаХарактеристикиКураторомПриСозданииЗадач</Event>
+				<Event name="OnExecute">ПодготовкаХарактеристикиКураторомПриВыполнении</Event>
+			</Events>
+		</Activity>
+		<Activity id="3" uuid="a3e57c01-a56c-55e4-91dd-fafebcf97079">
+			<Properties>
+				<Name>СогласованиеСтаршимПедагогом</Name>
+				<Title><v8:item><v8:lang>ru</v8:lang><v8:content>Согласование старшим педагогом СП-2</v8:content></v8:item></Title>
+				<Location top="120" left="380" bottom="220" right="560"/>
+				<TaskDescription>Проверить и утвердить характеристику студента</TaskDescription>
+				<AddressingAttributes>
+					<AddressingAttribute ref="Task.ЗадачаПоВоспитательнойРаботе.AddressingAttribute.РольИсполнителя">
+						<Value xsi:type="xs:string">СтаршийПедагогОтделения</Value>
+					</AddressingAttribute>
+				</AddressingAttributes>
+			</Properties>
+			<Events>
+				<Event name="OnCreateTask">СогласованиеСтаршимПедагогомПриСозданииЗадач</Event>
+				<Event name="OnExecute">СогласованиеСтаршимПедагогомПриВыполнении</Event>
+			</Events>
+		</Activity>
+		<Condition id="4" uuid="6bf68511-0ea4-5e45-8adb-cb6037b93e77">
+			<Properties>
+				<Name>УсловиеУтверждения</Name>
+				<Title><v8:item><v8:lang>ru</v8:lang><v8:content>Характеристика утверждена?</v8:content></v8:item></Title>
+				<Location top="120" left="620" bottom="220" right="740"/>
+				<TruePortIndex>1</TruePortIndex>
+				<FalsePortIndex>2</FalsePortIndex>
+			</Properties>
+			<Events>
+				<Event name="ConditionCheck">УсловиеУтвержденияПроверкаУсловия</Event>
+			</Events>
+		</Condition>
+		<Activity id="5" uuid="a943d1de-df12-5923-b745-c8a3c0d2f146">
+			<Properties>
+				<Name>ДоработкаКуратором</Name>
+				<Title><v8:item><v8:lang>ru</v8:lang><v8:content>Доработка характеристики куратором</v8:content></v8:item></Title>
+				<Location top="300" left="590" bottom="400" right="770"/>
+				<TaskDescription>Устранить замечания старшего педагога и направить повторно</TaskDescription>
+				<AddressingAttributes>
+					<AddressingAttribute ref="Task.ЗадачаПоВоспитательнойРаботе.AddressingAttribute.РольИсполнителя">
+						<Value xsi:type="xs:string">КураторУчебнойГруппы</Value>
+					</AddressingAttribute>
+				</AddressingAttributes>
+			</Properties>
+			<Events>
+				<Event name="OnCreateTask">ДоработкаКураторомПриСозданииЗадач</Event>
+				<Event name="OnExecute">ДоработкаКураторомПриВыполнении</Event>
+			</Events>
+		</Activity>
+		<Activity id="6" uuid="fb92f035-26ea-57c9-acd0-c4069fc991fc">
+			<Properties>
+				<Name>ВыдачаХарактеристики</Name>
+				<Title><v8:item><v8:lang>ru</v8:lang><v8:content>Печать бланка СПК и выдача</v8:content></v8:item></Title>
+				<Location top="120" left="820" bottom="220" right="1000"/>
+				<TaskDescription>Распечатать утвержденный бланк СПК и выдать по месту требования</TaskDescription>
+				<AddressingAttributes>
+					<AddressingAttribute ref="Task.ЗадачаПоВоспитательнойРаботе.AddressingAttribute.РольИсполнителя">
+						<Value xsi:type="xs:string">КураторУчебнойГруппы</Value>
+					</AddressingAttribute>
+				</AddressingAttributes>
+			</Properties>
+			<Events>
+				<Event name="OnCreateTask">ВыдачаХарактеристикиПриСозданииЗадач</Event>
+				<Event name="OnExecute">ВыдачаХарактеристикиПриВыполнении</Event>
+			</Events>
+		</Activity>
+		<Completion id="7" uuid="2c0d8684-e980-5694-b79d-b026ab6d172c">
+			<Properties>
+				<Name>Завершение</Name>
+				<Title><v8:item><v8:lang>ru</v8:lang><v8:content>Завершение</v8:content></v8:item></Title>
+				<Location top="140" left="1060" bottom="200" right="1120"/>
+			</Properties>
+			<Events>
+				<Event name="OnComplete">ЗавершениеПриЗавершении</Event>
+			</Events>
+		</Completion>
+		<ConnectionLine id="11"><Properties><Name>ЛинияСтартПодготовка</Name><Connect><From><Item>Старт</Item><PortIndex>1</PortIndex></From><To><Item>ПодготовкаХарактеристикиКуратором</Item><PortIndex>3</PortIndex></To></Connect><EndArrow>Filled</EndArrow></Properties></ConnectionLine>
+		<ConnectionLine id="12"><Properties><Name>ЛинияПодготовкаСогласование</Name><Connect><From><Item>ПодготовкаХарактеристикиКуратором</Item><PortIndex>1</PortIndex></From><To><Item>СогласованиеСтаршимПедагогом</Item><PortIndex>3</PortIndex></To></Connect><EndArrow>Filled</EndArrow></Properties></ConnectionLine>
+		<ConnectionLine id="13"><Properties><Name>ЛинияСогласованиеУсловие</Name><Connect><From><Item>СогласованиеСтаршимПедагогом</Item><PortIndex>1</PortIndex></From><To><Item>УсловиеУтверждения</Item><PortIndex>3</PortIndex></To></Connect><EndArrow>Filled</EndArrow></Properties></ConnectionLine>
+		<ConnectionLine id="14"><Properties><Name>ЛинияДаВыдача</Name><Title><v8:item><v8:lang>ru</v8:lang><v8:content>Да</v8:content></v8:item></Title><Connect><From><Item>УсловиеУтверждения</Item><PortIndex>1</PortIndex></From><To><Item>ВыдачаХарактеристики</Item><PortIndex>3</PortIndex></To></Connect><EndArrow>Filled</EndArrow></Properties></ConnectionLine>
+		<ConnectionLine id="15"><Properties><Name>ЛинияНетДоработка</Name><Title><v8:item><v8:lang>ru</v8:lang><v8:content>Нет</v8:content></v8:item></Title><Connect><From><Item>УсловиеУтверждения</Item><PortIndex>2</PortIndex></From><To><Item>ДоработкаКуратором</Item><PortIndex>0</PortIndex></To></Connect><EndArrow>Filled</EndArrow></Properties></ConnectionLine>
+		<ConnectionLine id="16"><Properties><Name>ЛинияВозвратНаСогласование</Name><Title><v8:item><v8:lang>ru</v8:lang><v8:content>Повторно</v8:content></v8:item></Title><Connect><From><Item>ДоработкаКуратором</Item><PortIndex>3</PortIndex></From><To><Item>СогласованиеСтаршимПедагогом</Item><PortIndex>2</PortIndex></To></Connect><EndArrow>Filled</EndArrow></Properties></ConnectionLine>
+		<ConnectionLine id="17"><Properties><Name>ЛинияВыдачаЗавершение</Name><Connect><From><Item>ВыдачаХарактеристики</Item><PortIndex>1</PortIndex></From><To><Item>Завершение</Item><PortIndex>3</PortIndex></To></Connect><EndArrow>Filled</EndArrow></Properties></ConnectionLine>
+	</Items>
+</GraphicalSchema>
