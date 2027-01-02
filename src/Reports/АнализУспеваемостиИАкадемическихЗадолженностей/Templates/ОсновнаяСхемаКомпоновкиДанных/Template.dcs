@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DataCompositionSchema xmlns="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcscom="http://v8.1c.ru/8.1/data-composition-system/common" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<dataSource>
+		<name>ИсточникДанных1</name>
+		<dataSourceType>Local</dataSourceType>
+	</dataSource>
+	<dataSet xsi:type="DataSetQuery">
+		<name>НаборДанных1</name>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>УчебнаяГруппа</dataPath>
+			<field>УчебнаяГруппа</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item><v8:lang>ru</v8:lang><v8:content>Учебная группа</v8:content></v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Специальность</dataPath>
+			<field>Специальность</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item><v8:lang>ru</v8:lang><v8:content>Специальность / профессия</v8:content></v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>УчебныйПериод</dataPath>
+			<field>УчебныйПериод</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item><v8:lang>ru</v8:lang><v8:content>Учебный период</v8:content></v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Студент</dataPath>
+			<field>Студент</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item><v8:lang>ru</v8:lang><v8:content>Обучающийся</v8:content></v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Курс</dataPath>
+			<field>Курс</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item><v8:lang>ru</v8:lang><v8:content>Курс</v8:content></v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ВсегоДисциплин</dataPath>
+			<field>ВсегоДисциплин</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item><v8:lang>ru</v8:lang><v8:content>Дисциплин в учете</v8:content></v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>СреднийБалл</dataPath>
+			<field>СреднийБалл</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item><v8:lang>ru</v8:lang><v8:content>Средний балл</v8:content></v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЧислоЗадолженностей</dataPath>
+			<field>ЧислоЗадолженностей</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item><v8:lang>ru</v8:lang><v8:content>Неаттестовано дисциплин</v8:content></v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЧасыБезУваж</dataPath>
+			<field>ЧасыБезУваж</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item><v8:lang>ru</v8:lang><v8:content>Пропуски без уваж., ч</v8:content></v8:item>
+			</title>
+		</field>
+		<dataSource>ИсточникДанных1</dataSource>
+		<query>ВЫБРАТЬ
+	Рег.Студент КАК Студент,
+	Рег.УчебныйПериод КАК УчебныйПериод,
+	Рег.Курс КАК Курс,
+	КОЛИЧЕСТВО(РАЗЛИЧНЫЕ Рег.УчебнаяДисциплина) КАК ВсегоДисциплин,
+	СРЕДНЕЕ(Рег.СреднийБалл) КАК СреднийБалл,
+	СУММА(ВЫБОР КОГДА Рег.НеАттестован ТОГДА 1 ИНАЧЕ 0 КОНЕЦ) КАК ЧислоЗадолженностей
+ПОМЕСТИТЬ ВТ_ПоказателиУспеваемости
+ИЗ
+	РегистрСведений.СводныеПоказателиУспеваемостиИЗадолженностей КАК Рег
+СГРУППИРОВАТЬ ПО
+	Рег.Студент,
+	Рег.УчебныйПериод,
+	Рег.Курс
+;
+ВЫБРАТЬ
+	Обороты.Студент КАК Студент,
+	Обороты.УчебныйПериод КАК УчебныйПериод,
+	СУММА(Обороты.ЧасыБезУважительнойПричиныОборот) КАК ЧасыБезУваж
+ПОМЕСТИТЬ ВТ_ПропускиПоПериодам
+ИЗ
+	РегистрНакопления.УчетПосещаемостиИПропусков.Обороты КАК Обороты
+СГРУППИРОВАТЬ ПО
+	Обороты.Студент,
+	Обороты.УчебныйПериод
+;
+ВЫБРАТЬ
+	Группы.Ссылка КАК УчебнаяГруппа,
+	Специальности.Ссылка КАК Специальность,
+	Периоды.Ссылка КАК УчебныйПериод,
+	Студенты.Ссылка КАК Студент,
+	Усп.Курс КАК Курс,
+	Усп.ВсегоДисциплин КАК ВсегоДисциплин,
+	Усп.СреднийБалл КАК СреднийБалл,
+	Усп.ЧислоЗадолженностей КАК ЧислоЗадолженностей,
+	ЕСТЬNULL(Проп.ЧасыБезУваж, 0) КАК ЧасыБезУваж
+ИЗ
+	ВТ_ПоказателиУспеваемости КАК Усп
+		ВНУТРЕННЕЕ СОЕДИНЕНИЕ Справочник.Студенты КАК Студенты
+		ПО Усп.Студент = Студенты.Ссылка
+		ВНУТРЕННЕЕ СОЕДИНЕНИЕ Справочник.УчебныеГруппы КАК Группы
+		ПО Студенты.УчебнаяГруппа = Группы.Ссылка
+		ЛЕВОЕ СОЕДИНЕНИЕ Справочник.СпециальностиИПрофессии КАК Специальности
+		ПО Группы.Специальность = Специальности.Ссылка
+		ВНУТРЕННЕЕ СОЕДИНЕНИЕ Справочник.УчебныеПериоды КАК Периоды
+		ПО Усп.УчебныйПериод = Периоды.Ссылка
+		ЛЕВОЕ СОЕДИНЕНИЕ ВТ_ПропускиПоПериодам КАК Проп
+		ПО Усп.Студент = Проп.Студент
+			И Усп.УчебныйПериод = Проп.УчебныйПериод
+УПОРЯДОЧИТЬ ПО
+	УчебнаяГруппа,
+	ЧислоЗадолженностей УБЫВ,
+	СреднийБалл УБЫВ</query>
+	</dataSet>
+	<totalField>
+		<dataPath>ВсегоДисциплин</dataPath>
+		<expression>Сумма(ВсегоДисциплин)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>СреднийБалл</dataPath>
+		<expression>Среднее(СреднийБалл)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>ЧислоЗадолженностей</dataPath>
+		<expression>Сумма(ЧислоЗадолженностей)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>ЧасыБезУваж</dataPath>
+		<expression>Сумма(ЧасыБезУваж)</expression>
+	</totalField>
+
+	<settingsVariant>
+		<dcsset:name>Основной</dcsset:name>
+		<dcsset:presentation xsi:type="v8:LocalStringType">
+			<v8:item><v8:lang>ru</v8:lang><v8:content>Анализ успеваемости и академических задолженностей студентов АУ «СПК»</v8:content></v8:item>
+		</dcsset:presentation>
+		<dcsset:settings xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows">
+			<dcsset:selection>
+					<dcsset:item xsi:type="dcsset:SelectedItemField"><dcsset:field>УчебнаяГруппа</dcsset:field></dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField"><dcsset:field>Специальность</dcsset:field></dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField"><dcsset:field>УчебныйПериод</dcsset:field></dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField"><dcsset:field>Студент</dcsset:field></dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField"><dcsset:field>Курс</dcsset:field></dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField"><dcsset:field>ВсегоДисциплин</dcsset:field></dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField"><dcsset:field>СреднийБалл</dcsset:field></dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField"><dcsset:field>ЧислоЗадолженностей</dcsset:field></dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField"><dcsset:field>ЧасыБезУваж</dcsset:field></dcsset:item>
+			</dcsset:selection>
+			<dcsset:order>
+					<dcsset:item xsi:type="dcsset:OrderItemField"><dcsset:field>ЧислоЗадолженностей</dcsset:field><dcsset:orderType>Desc</dcsset:orderType></dcsset:item>
+				</dcsset:order>
+			<dcsset:outputParameters>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>Заголовок</dcscor:parameter>
+					<dcscor:value xsi:type="v8:LocalStringType">
+						<v8:item><v8:lang>ru</v8:lang><v8:content>Анализ успеваемости и академических задолженностей студентов АУ «СПК»</v8:content></v8:item>
+					</dcscor:value>
+				</dcscor:item>
+			</dcsset:outputParameters>
+					<dcsset:item xsi:type="dcsset:StructureItemGroup">
+						<dcsset:groupItems>
+							<dcsset:item xsi:type="dcsset:GroupItemField">
+								<dcsset:field>УчебнаяГруппа</dcsset:field>
+								<dcsset:groupType>Items</dcsset:groupType>
+								<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+								<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+								<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+							</dcsset:item>
+						</dcsset:groupItems>
+						<dcsset:order>
+							<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+						</dcsset:order>
+						<dcsset:selection>
+							<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+						</dcsset:selection>
+						<dcsset:item xsi:type="dcsset:StructureItemGroup">
+							<dcsset:order>
+								<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+							</dcsset:order>
+							<dcsset:selection>
+								<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+							</dcsset:selection>
+						</dcsset:item>
+					</dcsset:item>
+		</dcsset:settings>
+	</settingsVariant>
+</DataCompositionSchema>

@@ -10,6 +10,15 @@
     <value>Анализ успеваемости и академических задолженностей</value>
   </synonym>
   <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.АнализУспеваемостиИАкадемическихЗадолженностей.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="6bcef3e0-c917-5f07-a88c-f0a075f307f1">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
   <commands uuid="fc535c93-3dc9-51cc-b913-7d5b70e117b1">
     <name>ПечатьОтчета</name>
     <synonym>
