@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DataCompositionSchema xmlns="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcscom="http://v8.1c.ru/8.1/data-composition-system/common" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<dataSource>
+		<name>ИсточникДанных1</name>
+		<dataSourceType>Local</dataSourceType>
+	</dataSource>
+	<dataSet xsi:type="DataSetQuery">
+		<name>НаборДанных1</name>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Подразделение</dataPath>
+			<field>Подразделение</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item><v8:lang>ru</v8:lang><v8:content>Структурное подразделение</v8:content></v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>УчебнаяГруппа</dataPath>
+			<field>УчебнаяГруппа</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item><v8:lang>ru</v8:lang><v8:content>Учебная группа</v8:content></v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Куратор</dataPath>
+			<field>Куратор</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item><v8:lang>ru</v8:lang><v8:content>Куратор группы</v8:content></v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Студент</dataPath>
+			<field>Студент</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item><v8:lang>ru</v8:lang><v8:content>Обучающийся</v8:content></v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЧасыВсего</dataPath>
+			<field>ЧасыВсего</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item><v8:lang>ru</v8:lang><v8:content>Всего пропусков, ч</v8:content></v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЧасыБезУваж</dataPath>
+			<field>ЧасыБезУваж</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item><v8:lang>ru</v8:lang><v8:content>Без уваж. причины, ч</v8:content></v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Опозданий</dataPath>
+			<field>Опозданий</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item><v8:lang>ru</v8:lang><v8:content>Опозданий</v8:content></v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>КоличествоДолгов</dataPath>
+			<field>КоличествоДолгов</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item><v8:lang>ru</v8:lang><v8:content>Неаттестовано дисциплин</v8:content></v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>СтатусКонтроля</dataPath>
+			<field>СтатусКонтроля</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item><v8:lang>ru</v8:lang><v8:content>Статус контроля</v8:content></v8:item>
+			</title>
+		</field>
+		<dataSource>ИсточникДанных1</dataSource>
+		<query>ВЫБРАТЬ
+	Обороты.Студент КАК Студент,
+	Обороты.УчебнаяГруппа КАК УчебнаяГруппа,
+	СУММА(Обороты.ЧасыПропусковВсегоОборот) КАК ЧасыВсего,
+	СУММА(Обороты.ЧасыБезУважительнойПричиныОборот) КАК ЧасыБезУваж,
+	СУММА(Обороты.КоличествоОпозданийОборот) КАК Опозданий
+ПОМЕСТИТЬ ВТ_ОборотыПосещаемости
+ИЗ
+	РегистрНакопления.УчетПосещаемостиИПропусков.Обороты КАК Обороты
+СГРУППИРОВАТЬ ПО
+	Обороты.Студент,
+	Обороты.УчебнаяГруппа
+;
+ВЫБРАТЬ
+	Усп.Студент КАК Студент,
+	СУММА(ВЫБОР КОГДА Усп.НеАттестован ТОГДА 1 ИНАЧЕ 0 КОНЕЦ) КАК КоличествоДолгов
+ПОМЕСТИТЬ ВТ_ЗадолженностиСтудентов
+ИЗ
+	РегистрСведений.СводныеПоказателиУспеваемостиИЗадолженностей КАК Усп
+СГРУППИРОВАТЬ ПО
+	Усп.Студент
+;
+ВЫБРАТЬ
+	Подразделения.Ссылка КАК Подразделение,
+	Группы.Ссылка КАК УчебнаяГруппа,
+	Кураторы.Ссылка КАК Куратор,
+	Студенты.Ссылка КАК Студент,
+	ЕСТЬNULL(Посещ.ЧасыВсего, 0) КАК ЧасыВсего,
+	ЕСТЬNULL(Посещ.ЧасыБезУваж, 0) КАК ЧасыБезУваж,
+	ЕСТЬNULL(Посещ.Опозданий, 0) КАК Опозданий,
+	ЕСТЬNULL(Долги.КоличествоДолгов, 0) КАК КоличествоДолгов,
+	ВЫБОР
+		КОГДА ЕСТЬNULL(Посещ.ЧасыБезУваж, 0) &gt;= &amp;ПорогКритическихПропусков
+			ТОГДА "Критично: совет профилактики СП-2"
+		КОГДА ЕСТЬNULL(Посещ.ЧасыБезУваж, 0) &gt; 0
+			ТОГДА "На контроле куратора"
+		ИНАЧЕ "Норма"
+	КОНЕЦ КАК СтатусКонтроля
+ИЗ
+	ВТ_ОборотыПосещаемости КАК Посещ
+		ВНУТРЕННЕЕ СОЕДИНЕНИЕ Справочник.Студенты КАК Студенты
+		ПО Посещ.Студент = Студенты.Ссылка
+		ВНУТРЕННЕЕ СОЕДИНЕНИЕ Справочник.УчебныеГруппы КАК Группы
+		ПО Посещ.УчебнаяГруппа = Группы.Ссылка
+		ЛЕВОЕ СОЕДИНЕНИЕ Справочник.СтруктурныеПодразделения КАК Подразделения
+		ПО Группы.СтруктурноеПодразделение = Подразделения.Ссылка
+		ЛЕВОЕ СОЕДИНЕНИЕ Справочник.СотрудникиКолледжа КАК Кураторы
+		ПО Группы.Куратор = Кураторы.Ссылка
+		ЛЕВОЕ СОЕДИНЕНИЕ ВТ_ЗадолженностиСтудентов КАК Долги
+		ПО Студенты.Ссылка = Долги.Студент
+УПОРЯДОЧИТЬ ПО
+	Подразделение,
+	УчебнаяГруппа,
+	ЧасыБезУваж УБЫВ</query>
+	</dataSet>
+	<totalField>
+		<dataPath>ЧасыВсего</dataPath>
+		<expression>Сумма(ЧасыВсего)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>ЧасыБезУваж</dataPath>
+		<expression>Сумма(ЧасыБезУваж)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>Опозданий</dataPath>
+		<expression>Сумма(Опозданий)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>КоличествоДолгов</dataPath>
+		<expression>Сумма(КоличествоДолгов)</expression>
+	</totalField>
+	<parameter>
+		<name>ПорогКритическихПропусков</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item><v8:lang>ru</v8:lang><v8:content>Порог критических пропусков (часов)</v8:content></v8:item>
+		</title>
+		<valueType><v8:Type>xs:decimal</v8:Type><v8:NumberQualifiers><v8:Digits>5</v8:Digits><v8:FractionDigits>0</v8:FractionDigits><v8:AllowedSign>Nonnegative</v8:AllowedSign></v8:NumberQualifiers></valueType>
+		<value xsi:type="xs:decimal">36</value>
+		<useRestriction>false</useRestriction>
+	</parameter>
+	<settingsVariant>
+		<dcsset:name>Основной</dcsset:name>
+		<dcsset:presentation xsi:type="v8:LocalStringType">
+			<v8:item><v8:lang>ru</v8:lang><v8:content>Сводная ведомость посещаемости и пропусков занятий АУ «СПК»</v8:content></v8:item>
+		</dcsset:presentation>
+		<dcsset:settings xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows">
+			<dcsset:selection>
+					<dcsset:item xsi:type="dcsset:SelectedItemField"><dcsset:field>Подразделение</dcsset:field></dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField"><dcsset:field>УчебнаяГруппа</dcsset:field></dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField"><dcsset:field>Куратор</dcsset:field></dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField"><dcsset:field>Студент</dcsset:field></dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField"><dcsset:field>ЧасыВсего</dcsset:field></dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField"><dcsset:field>ЧасыБезУваж</dcsset:field></dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField"><dcsset:field>Опозданий</dcsset:field></dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField"><dcsset:field>КоличествоДолгов</dcsset:field></dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField"><dcsset:field>СтатусКонтроля</dcsset:field></dcsset:item>
+			</dcsset:selection>
+			<dcsset:order>
+					<dcsset:item xsi:type="dcsset:OrderItemField"><dcsset:field>ЧасыБезУваж</dcsset:field><dcsset:orderType>Desc</dcsset:orderType></dcsset:item>
+				</dcsset:order>
+			<dcsset:outputParameters>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>Заголовок</dcscor:parameter>
+					<dcscor:value xsi:type="v8:LocalStringType">
+						<v8:item><v8:lang>ru</v8:lang><v8:content>Сводная ведомость посещаемости и пропусков занятий АУ «СПК»</v8:content></v8:item>
+					</dcscor:value>
+				</dcscor:item>
+			</dcsset:outputParameters>
+					<dcsset:item xsi:type="dcsset:StructureItemGroup">
+						<dcsset:groupItems>
+							<dcsset:item xsi:type="dcsset:GroupItemField">
+								<dcsset:field>Подразделение</dcsset:field>
+								<dcsset:groupType>Items</dcsset:groupType>
+								<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+								<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+								<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+							</dcsset:item>
+						</dcsset:groupItems>
+						<dcsset:order>
+							<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+						</dcsset:order>
+						<dcsset:selection>
+							<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+						</dcsset:selection>
+					<dcsset:item xsi:type="dcsset:StructureItemGroup">
+						<dcsset:groupItems>
+							<dcsset:item xsi:type="dcsset:GroupItemField">
+								<dcsset:field>УчебнаяГруппа</dcsset:field>
+								<dcsset:groupType>Items</dcsset:groupType>
+								<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+								<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+								<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+							</dcsset:item>
+						</dcsset:groupItems>
+						<dcsset:order>
+							<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+						</dcsset:order>
+						<dcsset:selection>
+							<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+						</dcsset:selection>
+						<dcsset:item xsi:type="dcsset:StructureItemGroup">
+							<dcsset:order>
+								<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+							</dcsset:order>
+							<dcsset:selection>
+								<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+							</dcsset:selection>
+						</dcsset:item>
+					</dcsset:item>
+					</dcsset:item>
+		</dcsset:settings>
+	</settingsVariant>
+</DataCompositionSchema>

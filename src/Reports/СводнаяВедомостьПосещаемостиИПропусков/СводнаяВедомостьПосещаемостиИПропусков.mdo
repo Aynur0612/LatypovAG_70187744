@@ -10,6 +10,15 @@
     <value>Сводная ведомость посещаемости и пропусков</value>
   </synonym>
   <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.СводнаяВедомостьПосещаемостиИПропусков.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="3a914d42-acf6-5838-a60c-b00b041f938b">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
   <commands uuid="6dcf51c3-e11f-5b1a-a0bf-51bb94fdeedd">
     <name>ПечатьОтчета</name>
     <synonym>
